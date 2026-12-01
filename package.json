@@ -4,6 +4,7 @@
 	"description": "",
 	"main": "index.js",
 	"scripts": {
+		"release:wporg": "node .config/release-wporg.js",
 		"start": "pnpm --filter gutenverse-core start & pnpm start:js & pnpm start:css",
 		"dev": "pnpm --filter gutenverse-core dev && pnpm start:dev && pnpm build:css",
 		"build": "pnpm --filter gutenverse-core build && pnpm build:js && pnpm build:css",

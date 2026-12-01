@@ -53,4 +53,7 @@ Watch for file changes using `npm start`
 
 To build the plugin, use the command `npm run production`, the plugin files will be under the `/release` folder.
 
+To publish a prepared release to WordPress.org, run `pnpm release:wporg`.
+See [the release guide](WORDPRESS-ORG-RELEASE.md) for prerequisites and review steps.
+
 ---
