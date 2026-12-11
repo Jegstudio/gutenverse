@@ -198,6 +198,10 @@ After some updates, WordPress may show an "Attempt Block Recovery" button for bl
 
 
 == Changelog ==
+= 4.2.5 =
+Bug fixes:
+- fix vulnaribility issue. credit: Kang MinSeok (AhnLab), Patchstack
+
 = 4.2.4 =
 Bug fixes:
 - fix nav menu canvas not shwoing properly on frontend when adden inside sticky Wrapper
