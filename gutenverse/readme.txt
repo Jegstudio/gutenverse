@@ -200,7 +200,7 @@ After some updates, WordPress may show an "Attempt Block Recovery" button for bl
 == Changelog ==
 = 4.2.6 =
 Bug fixes:
-- Fix Image Block causing nested editor render inside the editor.
+- Fix links navigating away from the editor or opening a nested editor in the Image, Feature List, Gallery, Logo Slider, Portfolio Gallery, and Post Comment blocks.
 
 = 4.2.5 =
 Bug fixes:
