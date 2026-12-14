@@ -63,7 +63,7 @@ const CommentPlaceholder = (props) => {
                             </div>
 
                             <div className="reply">
-                                <a rel="nofollow" className="comment-reply-link" href="#comment-40" data-commentid="40" data-postid="2175" data-belowelement="div-comment-40" data-respondelement="respond" data-replyto="Reply to user" aria-label="Reply to user">Reply</a>
+                                <a rel="nofollow" className="comment-reply-link" href="#comment-40" onClick={e => e.preventDefault()} data-commentid="40" data-postid="2175" data-belowelement="div-comment-40" data-respondelement="respond" data-replyto="Reply to user" aria-label="Reply to user">Reply</a>
                             </div>
                         </article>
                     </li>

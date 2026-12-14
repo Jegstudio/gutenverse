@@ -186,10 +186,13 @@ const ImageBlock = compose(
     };
 
     const urlAriaLabel = () => {
+        // Keep placeholder links from navigating the editor canvas iframe.
+        const preventNavigation = (event) => event.preventDefault();
+
         if (ariaLabel) {
-            return <a className="guten-image-wrapper" aria-label={ariaLabel} href="#" target={linkTarget} rel={rel} ><ImageBoxFigure {...attributes} /></a>;
+            return <a className="guten-image-wrapper" aria-label={ariaLabel} href="#" target={linkTarget} rel={rel} onClick={preventNavigation}><ImageBoxFigure {...attributes} /></a>;
         } else {
-            return <a className="guten-image-wrapper" href="#" target={linkTarget} rel={rel}><ImageBoxFigure {...attributes} /></a>;
+            return <a className="guten-image-wrapper" href="#" target={linkTarget} rel={rel} onClick={preventNavigation}><ImageBoxFigure {...attributes} /></a>;
         }
     };
 

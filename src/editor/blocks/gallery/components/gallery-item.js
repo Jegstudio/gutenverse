@@ -148,7 +148,7 @@ const GalleryItem = (attributes) => {
                                     )}
                                 </span>
                             </div>}
-                            {(!galleryItem.disableLink && linkIcon) && <a aria-label={`Link to ${galleryItem.title}`} href={galleryItem.link ? galleryItem.link : ''} className={`gallery-link link ${'none' !== zoomText && 'with-text'}`}>
+                            {(!galleryItem.disableLink && linkIcon) && <a aria-label={`Link to ${galleryItem.title}`} href={galleryItem.link ? galleryItem.link : ''} className={`gallery-link link ${'none' !== zoomText && 'with-text'}`} onClick={e => e.preventDefault()}>
                                 {undefined !== linkText && <p className="item-icon-text link-text">
                                     {linkText}
                                 </p>}
