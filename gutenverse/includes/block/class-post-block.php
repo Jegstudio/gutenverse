@@ -173,7 +173,7 @@ class Post_Block extends Post_Abstract {
 			$position            = 'type-3' === $this->attributes['postblockType'] ? 'position-' . esc_attr( $this->attributes['categoryPosition'] ) : '';
 			$class               = 'class="category-' . esc_attr( $category->slug ) . '"';
 			$category_aria_label = sprintf( __( 'View all posts in %s', 'gutenverse' ), $category->name );
-			$category            = '<div class="guten-post-category ' . $position . '"><span><a href="' . esc_url( get_category_link( $cat_id ) ) . '" aria-label="' . esc_attr( $category_aria_label ) . '" ' . $class . '>' . esc_attr( $category->name ) . '</a></span></div>';
+			$category            = '<div class="guten-post-category ' . $position . '"><span><a href="' . esc_url( get_category_link( $cat_id ) ) . '" aria-label="' . str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_attr( $category_aria_label ) ) . '" ' . $class . '>' . str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_attr( $category->name ) ) . '</a></span></div>';
 			if ( 'type-5' === $this->attributes['postblockType'] ) {
 				$category = '<div class="post-category-container">' . $category . '</div>';
 			}
@@ -198,7 +198,7 @@ class Post_Block extends Post_Abstract {
 			if ( $this->attr_is_true( $this->attributes['metaAuthorEnabled'] ) ) {
 				$author      = $post->post_author;
 				$author_url  = esc_url( get_author_posts_url( $author ) );
-				$author_name = esc_attr( get_the_author_meta( 'display_name', $author ) );
+				$author_name = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_attr( get_the_author_meta( 'display_name', $author ) ) );
 				$author_by   = esc_attr( $this->attributes['metaAuthorByText'] );
 
 				$icon          = esc_attr( $this->attributes['metaAuthorIcon'] );
@@ -435,10 +435,10 @@ class Post_Block extends Post_Abstract {
 		$loadmore_delay_last_idx = 1;
 
 		foreach ( $results as $idx => $post ) {
-			$thumbnail        = $this->get_thumbnail( $post->ID, $thumbnail_size['value'] );
+			$thumbnail        = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), $this->get_thumbnail( $post->ID, $thumbnail_size['value'] ) );
 			$primary_category = $this->get_primary_category( $post->ID );
 			$post_url         = esc_url( get_the_permalink( $post ) );
-			$post_title       = esc_attr( get_the_title( $post ) );
+			$post_title       = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_attr( get_the_title( $post ) ) );
 			$content          = '';
 
 			$added_class = $idx > $last_idx - 1 && $from_pag ? $add_class : '';

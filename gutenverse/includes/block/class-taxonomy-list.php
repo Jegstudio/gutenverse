@@ -66,7 +66,7 @@ class Taxonomy_List extends Block_Abstract {
 					echo '<div class="taxonomy-list-item">
 						<a href="' . esc_url( get_term_link( $category ) ) . '">
 							' . $icon . '
-							<div class="taxonomy-list-content">' . esc_html( $category->name ) . '</div>
+							<div class="taxonomy-list-content">' . str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_html( $category->name ) ) . '</div>
 						</a>
 						' . ( $show_count ? ( '<span class="taxonomy-list-count guten-taxonomy" >' . $this->gutenverse_wrap_count( $category->count, $bracket ) . '</span>' ) : '' ) . '
 					</div>';

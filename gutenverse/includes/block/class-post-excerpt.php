@@ -28,7 +28,7 @@ class Post_Excerpt extends Block_Abstract {
 		$html_tag = esc_html( $this->check_tag( $this->attributes['htmlTag'], 'p' ) );
 
 		if ( ! empty( $post_id ) ) {
-			$post_excerpt = get_the_excerpt( $post_id );
+			$post_excerpt = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), get_the_excerpt( $post_id ) );
 
 			if ( ! empty( $post_excerpt ) ) {
 

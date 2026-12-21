@@ -31,7 +31,7 @@ class Archive_Title extends Block_Abstract {
 		$link_target  = ! empty( $this->attributes['archiveLinkTarget'] ) ? '_blank' : '_self';
 		$link_rel     = ! empty( $this->attributes['archiveLinkRel'] ) ? $this->attributes['archiveLinkRel'] : 'noreferrer';
 
-		$archive_title = esc_html( $archive_title );
+		$archive_title = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_html( $archive_title ) );
 
 		if ( $category_url ) {
 			$link_attrs    = gutenverse_get_link_attributes(

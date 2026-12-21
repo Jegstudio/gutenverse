@@ -43,7 +43,7 @@ class Post_Terms extends Block_Abstract {
 						$content = "<div class='post-term-block inline-display'>";
 					}
 					foreach ( $term_list as $key => $term ) {
-						$term_name = $term->name;
+						$term_name = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_html( $term->name ) );
 						if ( 'term' === $link_to ) {
 							$link     = get_term_link( $term );
 							$content .= "<a href='{$link}' class='term-item'><{$html_tag}>$term_name</{$html_tag}></a>";
@@ -59,7 +59,7 @@ class Post_Terms extends Block_Abstract {
 				if ( ! empty( $term_list ) ) {
 					$count = count( $term_list );
 
-					$term = $term_list[0]->name;
+					$term = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_html( $term_list[0]->name ) );
 
 					if ( 'term' === $link_to ) {
 						$term = sprintf( '<a href="%1$s">%2$s</a>', esc_url( get_term_link( $term_list[0] ) ), $term );
@@ -68,7 +68,7 @@ class Post_Terms extends Block_Abstract {
 					$content .= sprintf( '<%1$s class="term-list">%2$s</%1$s>', $html_tag, $term );
 
 					for ( $i = 1; $i < $count; $i++ ) {
-						$term = $term_list[ $i ]->name;
+						$term = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_html( $term_list[ $i ]->name ) );
 
 						if ( 'term' === $link_to ) {
 							$term = sprintf( '<a href="%1$s">%2$s</a>', esc_url( get_term_link( $term_list[ $i ] ) ), $term );

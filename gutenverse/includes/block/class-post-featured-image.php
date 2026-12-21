@@ -45,7 +45,7 @@ class Post_Featured_Image extends Block_Abstract {
 		if ( $override_featured_image ) {
 			$content = apply_filters( 'gutenverse_featured_image_content', $content, $post_id, $this->attributes );
 		} elseif ( ! empty( $post_featured ) ) {
-			$content = get_the_post_thumbnail( $post_id, $image_size['value'], array( 'loading' => $image_load ) );
+			$content = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), get_the_post_thumbnail( $post_id, $image_size['value'], array( 'loading' => $image_load ) ) );
 		} elseif ( ! empty( $placeholder_img ) ) {
 			$content = '<img loading="' . esc_attr( $image_load ) . '" alt="post thumbnail placeholder" src="' . esc_url( GUTENVERSE_URL . '/assets/img/img-placeholder.jpg' ) . '"/>';
 		}

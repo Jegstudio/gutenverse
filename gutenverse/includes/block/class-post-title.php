@@ -29,7 +29,7 @@ class Post_Title extends Block_Abstract {
 		$post_link   = ! empty( $this->attributes['postLink'] ) ? $this->attributes['postLink'] : false;
 		$link_target = ! empty( $this->attributes['postLinkTarget'] ) ? '_blank' : '_self';
 		$link_rel    = ! empty( $this->attributes['postLinkRel'] ) ? $this->attributes['postLinkRel'] : 'noreferrer';
-		$post_title  = $post_id ? esc_html( get_the_title( $post_id ) ) : esc_html__( 'Post Title', 'gutenverse' );
+		$post_title  = $post_id ? str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_html( get_the_title( $post_id ) ) ) : esc_html__( 'Post Title', 'gutenverse' );
 
 		if ( $post_link ) {
 			$link_attrs = gutenverse_get_link_attributes(

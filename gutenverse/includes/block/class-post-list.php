@@ -181,7 +181,7 @@ class Post_List extends Post_Abstract {
 				$category_icon_svg  = isset( $this->attributes['metaCategoryIconSVG'] ) ? $this->attributes['metaCategoryIconSVG'] : '';
 
 				$category      = get_category( $this->get_primary_category( $post->ID ) );
-				$meta_category = isset( $category->name ) ? $category->name : '';
+				$meta_category = isset( $category->name ) ? str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_html( $category->name ) ) : '';
 				if ( $category_icon ) {
 					$icon_html = $this->render_icon( $category_icon_type, $category_icon, $category_icon_svg );
 				} else {
@@ -213,7 +213,7 @@ class Post_List extends Post_Abstract {
 			$thumbnail = null;
 			$bg        = null;
 
-			$title = esc_attr( get_the_title( $post ) );
+			$title = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_attr( get_the_title( $post ) ) );
 
 			if ( 'top' === $this->attributes['metaPosition'] ) {
 				$content = $this->post_meta( $post ) . '<span class="guten-postlist-title">' . $title . '</span>';
@@ -222,7 +222,7 @@ class Post_List extends Post_Abstract {
 			}
 
 			if ( $this->attr_is_true( $this->attributes['imageEnabled'] ) ) {
-				$thumbnail = get_the_post_thumbnail( $post->ID, $image_size );
+				$thumbnail = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), get_the_post_thumbnail( $post->ID, $image_size ) );
 			} elseif ( $this->attr_is_true( $this->attributes['iconEnabled'] ) ) {
 				$icon      = isset( $this->attributes['icon'] ) ? $this->attributes['icon'] : '';
 				$icon_type = isset( $this->attributes['iconType'] ) ? $this->attributes['iconType'] : 'icon';

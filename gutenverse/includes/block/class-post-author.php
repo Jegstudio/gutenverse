@@ -93,7 +93,7 @@ class Post_Author extends Block_Abstract {
 			$author_name = get_the_author_meta( 'display_name', $post->post_author );
 		}
 
-		return $author_name;
+		return str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_html( $author_name ) );
 	}
 
 	/**
@@ -155,7 +155,7 @@ class Post_Author extends Block_Abstract {
 		$component  = '<div class="right-content">';
 		$component .= "<{$html_tag} class={$class_name}>{$author_name}</{$html_tag}>";
 		if ( $author_bio ) {
-			$component .= '<span class="author-bio">' . esc_html( get_the_author_meta( 'description', $post->post_author ) ) . '</span>';
+			$component .= '<span class="author-bio">' . str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_html( get_the_author_meta( 'description', $post->post_author ) ) ) . '</span>';
 		}
 		$component .= '</div>';
 

@@ -88,10 +88,11 @@ class Post_Comment extends Block_Abstract {
 				comment_form( array(), $post_id );
 				$content = ob_get_clean();
 
-				return $comment_list . '<div class="comment-form">' . $content . '</div>';
+				$comment_list .= '<div class="comment-form">' . $content . '</div>';
 			}
 
-			return $comment_list;
+			// Blocks render before do_shortcode; keep comment and form text literal.
+			return str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), $comment_list );
 		}
 
 		return $this->empty_content();

@@ -59,7 +59,7 @@ class Image extends Block_Abstract {
 		$caption_html = '';
 		switch ( $caption_type ) {
 			case 'original':
-				$caption_text = ! empty( $caption_original ) ? esc_html( $caption_original ) : '';
+				$caption_text = ! empty( $caption_original ) ? str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_html( $caption_original ) ) : '';
 				$caption_html = '<span class="guten-caption">' . $caption_text . '</span>';
 				break;
 			case 'custom':
@@ -167,7 +167,7 @@ class Image extends Block_Abstract {
 
 		$img_attr_str = '';
 		foreach ( $img_attr as $key => $val ) {
-			$img_attr_str .= ' ' . esc_attr( $key ) . '="' . esc_attr( $val ) . '"';
+			$img_attr_str .= ' ' . esc_attr( $key ) . '="' . str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), esc_attr( $val ) ) . '"';
 		}
 
 		return '<img' . $img_attr_str . ' />';

@@ -4,7 +4,7 @@ Tags: blocks, page builder, website builder, block editor, site editor
 Requires at least: 5.9
 Tested up to: 7.1
 Requires PHP: 7.4
-Stable tag: 4.2.6
+Stable tag: 4.2.7
 License: GPLv3
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -198,6 +198,10 @@ After some updates, WordPress may show an "Attempt Block Recovery" button for bl
 
 
 == Changelog ==
+= 4.2.7 =
+Bug fixes:
+- Fix shortcode injection in 13 Block. Credit: Santh, Patchstack.
+
 = 4.2.6 =
 Bug fixes:
 - Fix links navigating away from the editor or opening a nested editor in the Image, Feature List, Gallery, Logo Slider, Portfolio Gallery, and Post Comment blocks.
