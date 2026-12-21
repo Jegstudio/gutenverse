@@ -247,6 +247,11 @@ class Post_Block extends Post_Abstract {
 	protected function get_excerpt( $post ) {
 		$excerpt = null;
 
+		// Do not expose stored excerpts or content until the post password is supplied.
+		if ( post_password_required( $post ) ) {
+			return $excerpt;
+		}
+
 		if ( $this->attr_is_true( $this->attributes['excerptEnabled'] ) ) {
 			$excerpt = $post->post_excerpt;
 

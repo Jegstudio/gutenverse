@@ -17,6 +17,25 @@ use Gutenverse\Framework\Block\Block_Abstract;
  * @package gutenverse\block
  */
 class Post_Comment extends Block_Abstract {
+	/** @var array Request-local form script/style placeholders. */
+	private static $form_raw_text = array();
+
+	/** Register after core do_blocks (9), before core formatting (10). */
+	public function __construct() {
+		add_filter( 'the_content', array( __CLASS__, 'protect_form_raw_text' ), 9 );
+		add_filter( 'the_content', array( __CLASS__, 'restore_form_raw_text' ), 12 );
+	}
+
+	/** Protect registered form raw text immediately before core's shortcode pass. */
+	public static function protect_form_raw_text( $content ) {
+		return str_replace( array_values( self::$form_raw_text ), array_keys( self::$form_raw_text ), $content );
+	}
+
+	/** Restore raw text after shortcode processing, without changing its syntax. */
+	public static function restore_form_raw_text( $content ) {
+		return str_replace( array_keys( self::$form_raw_text ), array_values( self::$form_raw_text ), $content );
+	}
+
 	/**
 	 * $attributes, $content
 	 *
@@ -84,11 +103,24 @@ class Post_Comment extends Block_Abstract {
 			}
 
 			if ( $show_form ) {
+				// Neutralise the visitor-derived list before adding trusted form scripts.
+				$comment_list = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), $comment_list );
 				ob_start();
 				comment_form( array(), $post_id );
 				$content = ob_get_clean();
 
-				$comment_list .= '<div class="comment-form">' . $content . '</div>';
+				// Form hooks may print inline JS/CSS. Entities are not decoded in raw text.
+				$parts = preg_split( '/(<script\b[^>]*>.*?<\/script\s*>|<style\b[^>]*>.*?<\/style\s*>)/is', $content, -1, PREG_SPLIT_DELIM_CAPTURE );
+				foreach ( $parts as $index => $part ) {
+					if ( 0 === $index % 2 ) {
+						$parts[ $index ] = str_replace( array( '[', ']' ), array( '&#91;', '&#93;' ), $part );
+					} else {
+						$token = '<!-- gutenverse-form-' . wp_generate_uuid4() . ' -->';
+						self::$form_raw_text[ $token ] = $part;
+					}
+				}
+
+				return $comment_list . '<div class="comment-form">' . implode( '', $parts ) . '</div>';
 			}
 
 			// Blocks render before do_shortcode; keep comment and form text literal.
