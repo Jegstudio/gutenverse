@@ -1,5 +1,9 @@
 # Shortcode output regression tests
 
+Date-query security checks run independently with `php tests/date-query.php` (also run with `php -n`). They exercise both actual REST handlers using request/render doubles, the shared validator, fail-closed query behavior, and forwarding to a query double. Coverage includes the reported nested relation under a time key, malformed types and ranges, nesting/clause limits, valid dates/groups, ordinary pagination, and internal random-week/month filters. They do not execute SQL or start an HTTP server.
+
+Both public pagination endpoints now reject any supplied `dateQuery` with HTTP 400. Internally supplied date queries accept bounded groups, post date columns, integer date parts, and `before`/`after` dates as `YYYY-MM-DD` or component arrays. Arbitrary relative-date strings and qualified column names in this attribute are intentionally rejected; invalid shared queries return no results. Internally generated random-week/month filters remain supported.
+
 Run with PHP and a local WordPress source directory (no database or running site required):
 
 ```sh

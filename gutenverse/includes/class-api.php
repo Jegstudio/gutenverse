@@ -262,6 +262,9 @@ class Api {
 	 */
 	public function post_block_data( $request ) {
 		$attributes    = $request->get_param( 'attributes' );
+		if ( ! is_array( $attributes ) || array_key_exists( 'dateQuery', $attributes ) ) {
+			return new \WP_Error( 'gutenverse_invalid_attributes', 'Pagination requires attributes without dateQuery.', array( 'status' => 400 ) );
+		}
 		$post_data     = new Post_Block();
 		$switched_blog = false;
 
@@ -301,6 +304,9 @@ class Api {
 	 */
 	public function post_list_data( $request ) {
 		$attributes = $request['attributes'];
+		if ( ! is_array( $attributes ) || array_key_exists( 'dateQuery', $attributes ) ) {
+			return new \WP_Error( 'gutenverse_invalid_attributes', 'Pagination requires attributes without dateQuery.', array( 'status' => 400 ) );
+		}
 		$post_data  = new Post_List();
 
 		$post_data->set_attributes( $attributes );
