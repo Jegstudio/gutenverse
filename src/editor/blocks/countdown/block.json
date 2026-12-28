@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/countdown",
+	"textdomain": "gutenverse",
 	"title": "Countdown",
 	"description": "Create a countdown block",
 	"category": "gutenverse-element",

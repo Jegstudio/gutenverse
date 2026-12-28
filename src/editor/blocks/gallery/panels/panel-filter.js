@@ -15,11 +15,11 @@ export const filterPanel = ({ filter }) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Filter Tab'),
+                    label: __('Filter Tab', 'gutenverse'),
                     value: 'tab'
                 },
                 {
-                    label: __('Filter & Search'),
+                    label: __('Filter & Search', 'gutenverse'),
                     value: 'search'
                 }
             ]

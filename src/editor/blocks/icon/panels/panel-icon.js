@@ -146,11 +146,11 @@ export const iconPanel = ({ elementId, iconView, iconBorderWidth, iconBorderRadi
             component: SelectControl,
             options: [
                 {
-                    label: 'Framed',
+                    label: __('Framed', 'gutenverse'),
                     value: 'framed'
                 },
                 {
-                    label: 'Stacked',
+                    label: __('Stacked', 'gutenverse'),
                     value: 'stacked'
                 }
             ]
@@ -167,19 +167,19 @@ export const iconPanel = ({ elementId, iconView, iconBorderWidth, iconBorderRadi
             },
             options: [
                 {
-                    label: 'Square',
+                    label: __('Square', 'gutenverse'),
                     value: 'square'
                 },
                 {
-                    label: 'Rounded',
+                    label: __('Rounded', 'gutenverse'),
                     value: 'rounded'
                 },
                 {
-                    label: 'Circle',
+                    label: __('Circle', 'gutenverse'),
                     value: 'circle'
                 },
                 {
-                    label: 'Custom',
+                    label: __('Custom', 'gutenverse'),
                     value: 'custom'
                 },
             ],

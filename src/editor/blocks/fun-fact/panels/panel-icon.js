@@ -15,15 +15,15 @@ export const iconPanel = ({ elementId, iconType, imageLoad, lazyLoad }) => {
             options: [
                 {
                     value: 'none',
-                    label: 'None'
+                    label: __('None', 'gutenverse')
                 },
                 {
                     value: 'icon',
-                    label: 'Icon'
+                    label: __('Icon', 'gutenverse')
                 },
                 {
                     value: 'image',
-                    label: 'Image'
+                    label: __('Image', 'gutenverse')
                 },
                 {
                     value: 'svg',

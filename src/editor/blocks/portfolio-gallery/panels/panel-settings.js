@@ -14,11 +14,11 @@ export const settingsPanel = (props) => {
             options: [
                 {
                     value: 'onhover',
-                    label: __('On Hover')
+                    label: __('On Hover', 'gutenverse')
                 },
                 {
                     value: 'onclick',
-                    label: __('On Click')
+                    label: __('On Click', 'gutenverse')
                 }
             ]
         },
@@ -102,11 +102,11 @@ export const settingsPanel = (props) => {
             options: [
                 {
                     value: 'row-reverse',
-                    label: __('Left')
+                    label: __('Left', 'gutenverse')
                 },
                 {
                     value: 'row',
-                    label: __('Right')
+                    label: __('Right', 'gutenverse')
                 }
             ],
         }

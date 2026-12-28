@@ -21,31 +21,31 @@ export const paginationPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('No Pagination'),
+                    label: __('No Pagination', 'gutenverse'),
                     value: 'disable'
                 },
                 {
-                    label: __('Normal Prev Next (Best for SEO)'),
+                    label: __('Normal Prev Next (Best for SEO)', 'gutenverse'),
                     value: 'normal-prevnext'
                 },
                 {
-                    label: __('Normal Number (Best for SEO)'),
+                    label: __('Normal Number (Best for SEO)', 'gutenverse'),
                     value: 'normal-number'
                 },
                 {
-                    label: __('Load More (Ajax)'),
+                    label: __('Load More (Ajax)', 'gutenverse'),
                     value: 'loadmore'
                 },
                 {
-                    label: __('Auto Load on Scroll (Ajax)'),
+                    label: __('Auto Load on Scroll (Ajax)', 'gutenverse'),
                     value: 'scrollload'
                 },
                 {
-                    label: __('Prev Next (Ajax)'),
+                    label: __('Prev Next (Ajax)', 'gutenverse'),
                     value: 'prevnext'
                 },
                 {
-                    label: __('Number (Ajax)'),
+                    label: __('Number (Ajax)', 'gutenverse'),
                     value: 'number'
                 },
             ],
@@ -130,11 +130,11 @@ export const paginationPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Before'),
+                    label: __('Before', 'gutenverse'),
                     value: 'before'
                 },
                 {
-                    label: __('After'),
+                    label: __('After', 'gutenverse'),
                     value: 'after'
                 }
             ]
@@ -146,27 +146,27 @@ export const paginationPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: 'None',
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: 'Fade In',
+                    label: __('Fade In', 'gutenverse'),
                     value: 'fadeIn'
                 },
                 {
-                    label: 'Fade In Left',
+                    label: __('Fade In Left', 'gutenverse'),
                     value: 'fadeInLeft'
                 },
                 {
-                    label: 'Fade In Down',
+                    label: __('Fade In Down', 'gutenverse'),
                     value: 'fadeInDown'
                 },
                 {
-                    label: 'Fade In Right',
+                    label: __('Fade In Right', 'gutenverse'),
                     value: 'fadeInRight'
                 },
                 {
-                    label: 'Fade In Up',
+                    label: __('Fade In Up', 'gutenverse'),
                     value: 'fadeInUp'
                 },
             ]
@@ -178,11 +178,11 @@ export const paginationPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: 'All',
+                    label: __('All', 'gutenverse'),
                     value: 'all'
                 },
                 {
-                    label: 'Sequential',
+                    label: __('Sequential', 'gutenverse'),
                     value: 'sequential'
                 },
             ]

@@ -173,7 +173,7 @@ const VideoBlock = compose(
             case 'externalLink':
                 return <div className="video-url-wrapper">
                     <div className="back" onClick={() => setAttributes({ videoType: '', videoSrc: null })}><ArrowLeft size={24} /></div>
-                    <h5 className="title">{__('Supported Video URL Types')}</h5>
+                    <h5 className="title">{__('Supported Video URL Types', 'gutenverse')}</h5>
                     <div className="video-icons">
                         <div className="video-icon youtube"><i className="fab fa-youtube" aria-hidden="true"></i></div>
                         <div className="video-icon twitch"><i className="fab fa-twitch" aria-hidden="true"></i></div>
@@ -189,18 +189,18 @@ const VideoBlock = compose(
                         onChange={setVideoURL}
                         withoutInteractiveFormatting
                     />
-                    <Button isPrimary onClick={() => setAttributes({ videoSrc: videoURL })}>{__('Render Video')}</Button>
+                    <Button isPrimary onClick={() => setAttributes({ videoSrc: videoURL })}>{__('Render Video', 'gutenverse')}</Button>
                 </div>;
             default:
                 return <>
-                    <h5 className="title">{__('Select Video Source')}</h5>
+                    <h5 className="title">{__('Select Video Source', 'gutenverse')}</h5>
                     <div className="upload-mode">
                         <VideoPicker {...props}>{({ open }) => <div onClick={() => {
                             open();
                             setAttributes({ videoType: 'upload' });
-                        }}><i className="fa fa-upload" aria-hidden="true"></i><span>{__('Media Files')}</span></div>}
+                        }}><i className="fa fa-upload" aria-hidden="true"></i><span>{__('Media Files', 'gutenverse')}</span></div>}
                         </VideoPicker>
-                        <div onClick={() => setAttributes({ videoType: 'externalLink' })}><i className="fa fa-link" aria-hidden="true"></i><span>{__('External Link')}</span></div>
+                        <div onClick={() => setAttributes({ videoType: 'externalLink' })}><i className="fa fa-link" aria-hidden="true"></i><span>{__('External Link', 'gutenverse')}</span></div>
                     </div>
                 </>;
         }

@@ -11,7 +11,7 @@ export const mainCommentPanel = (props) => {
         {
             id: 'submenuSplitter1',
             component: HeadingControl,
-            label: __('Comment Container')
+            label: __('Comment Container', 'gutenverse')
         },
         {
             id: 'mainContainerBgColor',
@@ -83,7 +83,7 @@ export const mainCommentPanel = (props) => {
         },
         {
             id: 'mainContainerBorder',
-            label: __('Container Border', '--gctd--'),
+            label: __('Container Border', 'gutenverse'),
             component: BorderResponsiveControl,
             allowDeviceControl: true,
             liveStyle: {
@@ -95,7 +95,7 @@ export const mainCommentPanel = (props) => {
         {
             id: 'submenuSplitter2',
             component: HeadingControl,
-            label: __('Comment Body')
+            label: __('Comment Body', 'gutenverse')
         },
         {
             id: 'mainBgColor',
@@ -167,7 +167,7 @@ export const mainCommentPanel = (props) => {
         },
         {
             id: 'mainBorder',
-            label: __('Comment Border', '--gctd--'),
+            label: __('Comment Border', 'gutenverse'),
             component: BorderResponsiveControl,
             allowDeviceControl: true,
             liveStyle: {

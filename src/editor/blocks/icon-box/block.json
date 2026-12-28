@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/icon-box",
+	"textdomain": "gutenverse",
 	"title": "Icon Box",
 	"description": "Add an information section with icon box.",
 	"class_callback": "\\Gutenverse\\Block\\Icon_Box",

@@ -26,15 +26,15 @@ export const contentPanel = ({showSupper}) => {
             options: [
                 {
                     value: '',
-                    label: 'None'
+                    label: __('None', 'gutenverse')
                 },
                 {
                     value: 'comma',
-                    label: 'Comma'
+                    label: __('Comma', 'gutenverse')
                 },
                 {
                     value: 'point',
-                    label: 'Point'
+                    label: __('Point', 'gutenverse')
                 },
             ]
         },

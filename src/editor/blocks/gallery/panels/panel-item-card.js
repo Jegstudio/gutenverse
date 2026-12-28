@@ -16,7 +16,7 @@ export const itemCardPanel = (props) => {
             id: 'divider-notice',
             component: AlertControl,
             children: <>
-                <span>{__('This Panel Option Only Show If You Choose "Card" for Layout Option')}</span>
+                <span>{__('This Panel Option Only Show If You Choose "Card" for Layout Option', 'gutenverse')}</span>
             </>
         },
     ];
@@ -109,7 +109,7 @@ export const itemCardPanel = (props) => {
         {
             id: 'submenuSplitter2',
             component: HeadingControl,
-            label: __('Title Style')
+            label: __('Title Style', 'gutenverse')
         },
         {
             id: 'itemCardTitleColor',
@@ -197,7 +197,7 @@ export const itemCardPanel = (props) => {
         {
             id: 'submenuSplitter3',
             component: HeadingControl,
-            label: __('Content Style')
+            label: __('Content Style', 'gutenverse')
         },
         {
             id: 'itemCardContentColor',

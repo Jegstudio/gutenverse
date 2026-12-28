@@ -74,11 +74,11 @@ export const dotsPanel = (props) => {
             options: [
                 {
                     value: 'general',
-                    label: 'General'
+                    label: __('General', 'gutenverse')
                 },
                 {
                     value: 'active',
-                    label: 'Active'
+                    label: __('Active', 'gutenverse')
                 }
             ],
             onChange: ({ __dotsNav }) => setSwitcher({ ...switcher, dotsNav: __dotsNav })

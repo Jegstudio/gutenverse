@@ -78,15 +78,15 @@ export const panelBody = (props) => {
             options: [
                 {
                     value: 'open',
-                    label: 'Open'
+                    label: __('Open', 'gutenverse')
                 },
                 {
                     value: 'closed',
-                    label: 'Closed'
+                    label: __('Closed', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __accordionBodyColor }) => setSwitcher({ ...switcher, accordionBodyColor: __accordionBodyColor })
@@ -131,7 +131,7 @@ export const panelBody = (props) => {
         {
             id: 'contentBackgroundGradient',
             show: !switcher.accordionBodyColor || switcher.accordionBodyColor === 'open',
-            type: __('Background Gradient', '--gctd--'),
+            type: __('Background Gradient', 'gutenverse'),
             component: BackgroundControl,
             allowDeviceControl: false,
             options: ['gradient'],
@@ -170,7 +170,7 @@ export const panelBody = (props) => {
         {
             id: 'contentBackgroundGradientClosed',
             show: switcher.accordionBodyColor === 'closed',
-            type: __('Background Gradient', '--gctd--'),
+            type: __('Background Gradient', 'gutenverse'),
             component: BackgroundControl,
             allowDeviceControl: false,
             options: ['gradient'],
@@ -178,7 +178,7 @@ export const panelBody = (props) => {
         {
             id: 'contentBackgroundGradientHover',
             show: switcher.accordionBodyColor === 'hover',
-            type: __('Background Gradient', '--gctd--'),
+            type: __('Background Gradient', 'gutenverse'),
             component: BackgroundControl,
             allowDeviceControl: false,
             options: ['gradient'],

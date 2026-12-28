@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/icon-list-item",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Icon_List_Item",
 	"title": "Icon List Item",
 	"description": "Show an icon list.",

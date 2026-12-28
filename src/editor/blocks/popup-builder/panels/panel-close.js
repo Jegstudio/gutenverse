@@ -17,13 +17,13 @@ export const closePanel = (props) => {
         {
             id: 'closePopupOverlay',
             label: __('Click overlay to close', 'gutenverse'),
-            description: __('Enable this option to close popup when overlay clicked.'),
+            description: __('Enable this option to close popup when overlay clicked.', 'gutenverse'),
             component: CheckboxControl,
         },
         {
             id: 'showCloseButton',
             label: __('Show Close Button', 'gutenverse'),
-            description: __('Show close button '),
+            description: __('Show close button ', 'gutenverse'),
             component: CheckboxControl,
         },
         {
@@ -330,11 +330,11 @@ export const closePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __closeSwitch }) => setSwitcher({ ...switcher, closeSwitch: __closeSwitch })

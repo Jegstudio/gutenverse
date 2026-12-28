@@ -41,11 +41,11 @@ export const panelDescriptionStyle = props => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __descriptionHover }) => setSwitcher({ ...switcher, descriptionHover: __descriptionHover })

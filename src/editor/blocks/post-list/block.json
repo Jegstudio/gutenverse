@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/post-list",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Post_List",
 	"title": "Post List",
 	"description": "Show a list of posts of your choice.",

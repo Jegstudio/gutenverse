@@ -16,15 +16,15 @@ export const contentPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('None'),
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: __('Text'),
+                    label: __('Text', 'gutenverse'),
                     value: 'text'
                 },
                 {
-                    label: __('Icon'),
+                    label: __('Icon', 'gutenverse'),
                     value: 'icon'
                 },
             ],

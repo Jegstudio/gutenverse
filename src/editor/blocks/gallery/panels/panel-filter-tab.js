@@ -17,7 +17,7 @@ export const filterTabPanel = (props) => {
             id: 'divider-notice',
             component: AlertControl,
             children: <>
-                <span>{__('This Panel Option Only Show If You Choose "Filter Tab" for Filter Type Option')}</span>
+                <span>{__('This Panel Option Only Show If You Choose "Filter Tab" for Filter Type Option', 'gutenverse')}</span>
             </>
         },
     ];
@@ -76,11 +76,11 @@ export const filterTabPanel = (props) => {
             options: [
                 {
                     value: 'general',
-                    label: 'General'
+                    label: __('General', 'gutenverse')
                 },
                 {
                     value: 'active',
-                    label: 'Active'
+                    label: __('Active', 'gutenverse')
                 }
             ],
             onChange: ({ __filterTab }) => setSwitcher({ ...switcher, filterTab: __filterTab })

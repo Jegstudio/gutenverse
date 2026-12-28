@@ -14,15 +14,15 @@ export const contentPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Top'),
+                    label: __('Top', 'gutenverse'),
                     value: 'start'
                 },
                 {
-                    label: __('Middle'),
+                    label: __('Middle', 'gutenverse'),
                     value: 'center'
                 },
                 {
-                    label: __('Bottom'),
+                    label: __('Bottom', 'gutenverse'),
                     value: 'end'
                 },
             ],
@@ -93,11 +93,11 @@ export const contentPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __colorSwitch }) => setSwitcher({ ...switcher, colorSwitch: __colorSwitch })

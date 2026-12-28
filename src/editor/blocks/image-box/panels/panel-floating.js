@@ -15,7 +15,7 @@ export const panelFloating = props => {
             show: contentStyle !== 'floating',
             component: AlertControl,
             children: <>
-                <span>{__('This Panel Option Only Show If You Choose Image Content Style "Floating"')}</span>
+                <span>{__('This Panel Option Only Show If You Choose Image Content Style "Floating"', 'gutenverse')}</span>
             </>
         },
         {
@@ -87,11 +87,11 @@ export const panelFloating = props => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __imageBoxFloat }) => setSwitcher({ ...switcher, imageBoxFloat: __imageBoxFloat })

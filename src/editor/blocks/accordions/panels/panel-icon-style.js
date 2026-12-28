@@ -61,11 +61,11 @@ export const panelIconStyle = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'active',
-                    label: 'Active'
+                    label: __('Active', 'gutenverse')
                 }
             ],
             onChange: ({ __accIconActive }) => setSwitcher({ ...switcher, accIcon: __accIconActive })

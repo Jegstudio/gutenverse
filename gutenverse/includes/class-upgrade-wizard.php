@@ -126,6 +126,8 @@ class Upgrade_Wizard {
 			true
 		);
 
+		wp_set_script_translations( 'gutenverse-wizard', 'gutenverse', GUTENVERSE_LANG_DIR );
+
 		wp_localize_script(
 			'gutenverse-wizard',
 			'GutenverseWizard',
@@ -287,6 +289,8 @@ class Upgrade_Wizard {
 			GUTENVERSE_VERSION,
 			true
 		);
+
+		wp_set_script_translations( 'gutenverse-wizard', 'gutenverse', GUTENVERSE_LANG_DIR );
 
 		wp_localize_script(
 			'gutenverse-wizard',

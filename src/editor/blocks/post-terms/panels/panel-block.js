@@ -15,7 +15,7 @@ export const blockPanel = (props) => {
             id: 'term-notice',
             component: AlertControl,
             children: <>
-                <span>{__('This Panel Option Only Show If You Choose Content Type "Block"')}</span>
+                <span>{__('This Panel Option Only Show If You Choose Content Type "Block"', 'gutenverse')}</span>
             </>
         },
         {
@@ -72,11 +72,11 @@ export const blockPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __termHover }) => setSwitcher({ ...switcher, termHover: __termHover })

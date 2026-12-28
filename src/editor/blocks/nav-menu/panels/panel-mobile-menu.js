@@ -33,11 +33,11 @@ export const mobileMenuPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Custom URL'),
+                    label: __('Custom URL', 'gutenverse'),
                     value: 'custom'
                 },
                 {
-                    label: __('Default (Home)'),
+                    label: __('Default (Home)', 'gutenverse'),
                     value: 'home'
                 },
             ],

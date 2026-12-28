@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/feature-list",
+	"textdomain": "gutenverse",
 	"title": "Feature List",
 	"description": "Add an information section with icon box.",
 	"category": "gutenverse-element",

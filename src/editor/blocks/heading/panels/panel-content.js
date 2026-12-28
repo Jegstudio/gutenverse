@@ -16,27 +16,27 @@ export const contentPanel = () => {
             component: SelectControl,
             options: [
                 {
-                    label: __('H1'),
+                    label: __('H1', 'gutenverse'),
                     value: 1
                 },
                 {
-                    label: __('H2'),
+                    label: __('H2', 'gutenverse'),
                     value: 2
                 },
                 {
-                    label: __('H3'),
+                    label: __('H3', 'gutenverse'),
                     value: 3
                 },
                 {
-                    label: __('H4'),
+                    label: __('H4', 'gutenverse'),
                     value: 4
                 },
                 {
-                    label: __('H5'),
+                    label: __('H5', 'gutenverse'),
                     value: 5
                 },
                 {
-                    label: __('H6'),
+                    label: __('H6', 'gutenverse'),
                     value: 6
                 },
             ],

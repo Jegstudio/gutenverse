@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/social-share",
+	"textdomain": "gutenverse",
 	"title": "Social Share",
 	"description": "Allow your visitor to share the current page",
 	"category": "gutenverse-element",

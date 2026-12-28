@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/post-date",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Post_Date",
 	"title": "Post Date",
 	"description": "Show the published/modified date of a single post.",

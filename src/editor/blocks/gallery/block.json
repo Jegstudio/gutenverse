@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/gallery",
+	"textdomain": "gutenverse",
 	"title": "Gallery",
 	"description": "Showcase your images in grid or masonry layout, with a popup and zoom option.",
 	"category": "gutenverse-element",

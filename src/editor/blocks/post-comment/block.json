@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/post-comment",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Post_Comment",
 	"title": "Post Comment",
 	"description": "Show comment section of a single post.",

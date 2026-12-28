@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/testimonials",
+	"textdomain": "gutenverse",
 	"title": "Testimonials",
 	"class_callback": "\\Gutenverse\\Block\\Testimonials",
 	"description": "Showcase your client's or people's testimonals.",

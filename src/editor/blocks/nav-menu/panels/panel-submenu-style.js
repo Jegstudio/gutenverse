@@ -180,15 +180,15 @@ export const SubmenuItemStyle = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
                 {
                     value: 'active',
-                    label: 'Active'
+                    label: __('Active', 'gutenverse')
                 }
             ],
             onChange: ({ __submenuState }) => setSwitcher({ ...switcher, itemState: __submenuState })
@@ -398,7 +398,7 @@ export const SubmenuItemStyle = (props) => {
         {
             id: 'submenuItemBorderHeadingResponsive',
             component: HeadingControl,
-            label: __('Submenu Border')
+            label: __('Submenu Border', 'gutenverse')
         },
         {
             id: 'submenuItemBorder',
@@ -431,7 +431,7 @@ export const SubmenuItemStyle = (props) => {
         {
             id: 'submenuFirstItemBorderHeading',
             component: HeadingControl,
-            label: __('Submenu First Child Border')
+            label: __('Submenu First Child Border', 'gutenverse')
         },
         {
             id: 'submenuFirstItemBorder',
@@ -464,7 +464,7 @@ export const SubmenuItemStyle = (props) => {
         {
             id: 'submenuLastItemBorderHeading',
             component: HeadingControl,
-            label: __('Submenu Last Child Border')
+            label: __('Submenu Last Child Border', 'gutenverse')
         },
         {
             id: 'submenuLastItemBorder',

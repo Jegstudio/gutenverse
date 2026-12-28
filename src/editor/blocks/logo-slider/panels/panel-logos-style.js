@@ -57,23 +57,23 @@ export const logosStylePanel = (props) => {
             options: [
                 {
                     value: 'cover',
-                    label: 'Cover'
+                    label: __('Cover', 'gutenverse')
                 },
                 {
                     value: 'contain',
-                    label: 'Contain'
+                    label: __('Contain', 'gutenverse')
                 },
                 {
                     value: 'fill',
-                    label: 'Fill'
+                    label: __('Fill', 'gutenverse')
                 },
                 {
                     value: 'scale-down',
-                    label: 'Scale Down'
+                    label: __('Scale Down', 'gutenverse')
                 },
                 {
                     value: 'none',
-                    label: 'None'
+                    label: __('None', 'gutenverse')
                 },
             ],
             allowDeviceControl: true,
@@ -84,11 +84,11 @@ export const logosStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __imageHover }) => setSwitcher({ ...switcher, imageHover: __imageHover })

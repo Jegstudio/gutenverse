@@ -17,7 +17,7 @@ export const styleTextNormalPanel = (props) => {
         },
         {
             id: 'normalColorType',
-            label: __('Color Type'),
+            label: __('Color Type', 'gutenverse'),
             component: SelectControl,
             options: [
                 {
@@ -36,11 +36,11 @@ export const styleTextNormalPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __colorHover }) => setSwitcher({ ...switcher, color: __colorHover })

@@ -40,7 +40,7 @@ const ImageRatioToolbar = ({ ratio, setAttributes, setCrop }) => {
                         aria-expanded={ isOpen }
                         aria-haspopup="true"
                         icon={ <ImageRatio index={ ratio } isPressed={true} /> }
-                        label={ __( 'Change crop ratio' ) }
+                        label={ __( 'Change crop ratio', 'gutenverse' ) }
                         onClick={ onToggle }
                         onKeyDown={ openOnArrowDown }
                         showTooltip

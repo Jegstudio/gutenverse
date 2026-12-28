@@ -74,19 +74,19 @@ export const imagePanel = (props) => {
             allowDeviceControl: true,
             options: [
                 {
-                    label: 'Default',
+                    label: __('Default', 'gutenverse'),
                     value: 'default'
                 },
                 {
-                    label: 'Fill',
+                    label: __('Fill', 'gutenverse'),
                     value: 'fill'
                 },
                 {
-                    label: 'Cover',
+                    label: __('Cover', 'gutenverse'),
                     value: 'cover'
                 },
                 {
-                    label: 'Contain',
+                    label: __('Contain', 'gutenverse'),
                     value: 'contain'
                 },
             ],

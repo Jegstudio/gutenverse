@@ -156,7 +156,7 @@ const SocialIcon = compose(
                         usingDynamic={true}
                         setPanelState={setPanelState}
                         panelState={socialIconPanelState}
-                        title="Item Link"
+                        title={__("Item Link", 'gutenverse')}
                         panelIsClicked={panelIsClicked}
                         setPanelIsClicked={setPanelIsClicked}
                     />,
@@ -177,8 +177,8 @@ const SocialIcon = compose(
                 {renderIcon(icon, iconType, iconSVG)}
                 <RichText
                     tagName="span"
-                    aria-label={__('Button text')}
-                    placeholder={__('Add text…')}
+                    aria-label={__('Button text', 'gutenverse')}
+                    placeholder={__('Add text…', 'gutenverse')}
                     value={text}
                     onChange={(value) => setAttributes({ text: value })}
                     withoutInteractiveFormatting

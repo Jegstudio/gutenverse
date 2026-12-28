@@ -1,3 +1,4 @@
+import { __ } from '@wordpress/i18n';
 import { compose } from '@wordpress/compose';
 import { classnames } from 'gutenverse-core/components';
 import GalleryItem from './components/gallery-item';
@@ -152,7 +153,7 @@ const save = compose(
             </div>
             {enableLoadMore && (showed < images.length) && <div className="load-more-items">
                 <div className="guten-gallery-loadmore">
-                    <a aria-label="Load more" href="#" className="guten-gallery-load-more">
+                    <a aria-label={__("Load more", 'gutenverse')} href="#" className="guten-gallery-load-more">
                         {enableLoadIcon && enableLoadIconPosition === 'before' && <span className="load-more-icon icon-position-before" aria-hidden="true">
                             {enableLoadIconType === 'svg' && enableLoadIconSVG ? (
                                 <div

@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/team",
+	"textdomain": "gutenverse",
 	"title": "Team",
 	"description": "Show your team details.",
 	"category": "gutenverse-element",

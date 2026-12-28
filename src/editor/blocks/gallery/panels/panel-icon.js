@@ -17,11 +17,11 @@ export const iconPanel = (props) => {
             options: [
                 {
                     value: 'icon',
-                    label: 'Icon'
+                    label: __('Icon', 'gutenverse')
                 },
                 {
                     value: 'text',
-                    label: 'Text'
+                    label: __('Text', 'gutenverse')
                 }
             ],
             onChange: ({ __textIcon }) => setSwitcher({ ...switcher, textIcon: __textIcon })
@@ -158,11 +158,11 @@ export const iconPanel = (props) => {
             options: [
                 {
                     value: 'all',
-                    label: __('All in One')
+                    label: __('All in One', 'gutenverse')
                 },
                 {
                     value: 'custom',
-                    label: __('Custom')
+                    label: __('Custom', 'gutenverse')
                 },
             ],
         },
@@ -311,19 +311,19 @@ export const iconPanel = (props) => {
             options: [
                 {
                     value: 'column',
-                    label: __('Top')
+                    label: __('Top', 'gutenverse')
                 },
                 {
                     value: 'column-reverse',
-                    label: __('Bottom')
+                    label: __('Bottom', 'gutenverse')
                 },
                 {
                     value: 'row',
-                    label: __('Left')
+                    label: __('Left', 'gutenverse')
                 },
                 {
                     value: 'row-reverse',
-                    label: __('Right')
+                    label: __('Right', 'gutenverse')
                 },
             ],
         },
@@ -333,7 +333,7 @@ export const iconPanel = (props) => {
             id: 'textZoomHeading',
             component: HeadingControl,
             show: switcher.textIcon === 'text',
-            label: __('Text Zoom Styles')
+            label: __('Text Zoom Styles', 'gutenverse')
         },
         {
             id: 'textZoomTypography',
@@ -449,7 +449,7 @@ export const iconPanel = (props) => {
             id: 'textLinkHeading',
             component: HeadingControl,
             show: switcher.textIcon === 'text',
-            label: __('Text Link Styles')
+            label: __('Text Link Styles', 'gutenverse')
         },
         {
             id: 'textLinkTypography',

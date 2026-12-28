@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/accordion",
+	"textdomain": "gutenverse",
 	"title": "Accordion Item",
 	"description": "Create content inside an accordion element.",
 	"category": "gutenverse-element",

@@ -34,31 +34,31 @@ export const settingPanel = ({showSub}) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('H1'),
+                    label: __('H1', 'gutenverse'),
                     value: 'h1'
                 },
                 {
-                    label: __('H2'),
+                    label: __('H2', 'gutenverse'),
                     value: 'h2'
                 },
                 {
-                    label: __('H3'),
+                    label: __('H3', 'gutenverse'),
                     value: 'h3'
                 },
                 {
-                    label: __('H4'),
+                    label: __('H4', 'gutenverse'),
                     value: 'h4'
                 },
                 {
-                    label: __('H5'),
+                    label: __('H5', 'gutenverse'),
                     value: 'h5'
                 },
                 {
-                    label: __('H6'),
+                    label: __('H6', 'gutenverse'),
                     value: 'h6'
                 },
                 {
-                    label: __('SPAN'),
+                    label: __('SPAN', 'gutenverse'),
                     value: 'span'
                 },
             ],
@@ -69,51 +69,51 @@ export const settingPanel = ({showSub}) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('H1'),
+                    label: __('H1', 'gutenverse'),
                     value: 'h1'
                 },
                 {
-                    label: __('H2'),
+                    label: __('H2', 'gutenverse'),
                     value: 'h2'
                 },
                 {
-                    label: __('H3'),
+                    label: __('H3', 'gutenverse'),
                     value: 'h3'
                 },
                 {
-                    label: __('H4'),
+                    label: __('H4', 'gutenverse'),
                     value: 'h4'
                 },
                 {
-                    label: __('H5'),
+                    label: __('H5', 'gutenverse'),
                     value: 'h5'
                 },
                 {
-                    label: __('H6'),
+                    label: __('H6', 'gutenverse'),
                     value: 'h6'
                 },
                 {
-                    label: __('SPAN'),
+                    label: __('SPAN', 'gutenverse'),
                     value: 'span'
                 },
             ],
         },
         {
             id: 'text',
-            label: __('Main Text'),
+            label: __('Main Text', 'gutenverse'),
             component: TextControl,
             liveUpdate: true,
         },
         {
             id: 'focusText',
-            label: __('Focus Text'),
+            label: __('Focus Text', 'gutenverse'),
             component: TextControl,
             liveUpdate: true,
         },
         {
             id: 'subText',
             show: showSub && showSub !== 'none',
-            label: __('Subtitle Text'),
+            label: __('Subtitle Text', 'gutenverse'),
             component: TextControl,
             liveUpdate: true,
         },
@@ -123,15 +123,15 @@ export const settingPanel = ({showSub}) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('None'),
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: __('Top'),
+                    label: __('Top', 'gutenverse'),
                     value: 'top'
                 },
                 {
-                    label: __('Bottom'),
+                    label: __('Bottom', 'gutenverse'),
                     value: 'bottom'
                 },
             ]

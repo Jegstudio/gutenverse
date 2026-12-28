@@ -42,7 +42,7 @@ export const buttonPanel = (props) => {
         },
         {
             id: 'role',
-            label: __('Button Role'),
+            label: __('Button Role', 'gutenverse'),
             component: SelectControl,
             options: [
                 {
@@ -62,7 +62,7 @@ export const buttonPanel = (props) => {
         },
         {
             id: 'buttonType',
-            label: __('Button Type'),
+            label: __('Button Type', 'gutenverse'),
             component: SelectControl,
             options: [
                 {
@@ -89,7 +89,7 @@ export const buttonPanel = (props) => {
         },
         {
             id: 'buttonSize',
-            label: __('Button Size'),
+            label: __('Button Size', 'gutenverse'),
             component: SelectControl,
             options: [
                 {
@@ -188,7 +188,7 @@ export const buttonPanel = (props) => {
         },
         {
             id: 'iconPosition',
-            label: __('Icon Position'),
+            label: __('Icon Position', 'gutenverse'),
             show: showIcon,
             component: SelectControl,
             options: [

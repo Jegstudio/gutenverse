@@ -146,11 +146,11 @@ export const panelStyle = props => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __socialHover }) => setSwitcher({ ...switcher, socialHover: __socialHover })
@@ -402,7 +402,7 @@ export const panelStyle = props => {
         {
             id: 'boxShadow',
             show: !switcher.socialHover || switcher.socialHover === 'normal',
-            label: __('Box Shadow', '--gctd--'),
+            label: __('Box Shadow', 'gutenverse'),
             component: BoxShadowControl,
             liveStyle: [
                 {
@@ -421,7 +421,7 @@ export const panelStyle = props => {
         {
             id: 'boxShadowHover',
             show: switcher.socialHover === 'hover',
-            label: __('Box Shadow', '--gctd--'),
+            label: __('Box Shadow', 'gutenverse'),
             component: BoxShadowControl,
             liveStyle: [
                 {

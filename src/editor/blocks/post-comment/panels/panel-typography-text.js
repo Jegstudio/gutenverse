@@ -16,11 +16,11 @@ export const textTypographyPanel = (props) => {
             options: [
                 {
                     value: 'formComment',
-                    label: 'Form Comment'
+                    label: __('Form Comment', 'gutenverse')
                 },
                 {
                     value: 'listComment',
-                    label: 'List Comment'
+                    label: __('List Comment', 'gutenverse')
                 }
             ],
             onChange: ({ __commentType }) => setSwitcher({ ...switcher, commentType: __commentType })
@@ -80,7 +80,7 @@ export const textTypographyPanel = (props) => {
             id: 'splitSubmenu1',
             component: HeadingControl,
             show: switcher.commentType === 'listComment',
-            label: __('Comment Text')
+            label: __('Comment Text', 'gutenverse')
         },
         {
             id: 'typographyTextList',
@@ -136,7 +136,7 @@ export const textTypographyPanel = (props) => {
             id: 'splitSubmenu2',
             component: HeadingControl,
             show: switcher.commentType === 'listComment',
-            label: __('Username Suffix')
+            label: __('Username Suffix', 'gutenverse')
         },
         {
             id: 'suffixTypography',

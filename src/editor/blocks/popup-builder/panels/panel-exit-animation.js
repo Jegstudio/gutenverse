@@ -9,43 +9,43 @@ export const exitAnimationPanel = () => {
             component: SelectControl,
             options: [
                 {
-                    label: 'None',
+                    label: __('None', 'gutenverse'),
                     value: ''
                 },
                 {
-                    label: 'Fade Out',
+                    label: __('Fade Out', 'gutenverse'),
                     value: 'fadeIn'
                 },
                 {
-                    label: 'Fade Out Left',
+                    label: __('Fade Out Left', 'gutenverse'),
                     value: 'fadeInLeft'
                 },
                 {
-                    label: 'Fade Out Up',
+                    label: __('Fade Out Up', 'gutenverse'),
                     value: 'fadeInDown'
                 },
                 {
-                    label: 'Fade Out Right',
+                    label: __('Fade Out Right', 'gutenverse'),
                     value: 'fadeInRight'
                 },
                 {
-                    label: 'Fade Out Down',
+                    label: __('Fade Out Down', 'gutenverse'),
                     value: 'fadeInUp'
                 },
                 {
-                    label: 'Slide Out Left',
+                    label: __('Slide Out Left', 'gutenverse'),
                     value: 'slideInLeft'
                 },
                 {
-                    label: 'Slide Out Up',
+                    label: __('Slide Out Up', 'gutenverse'),
                     value: 'slideInDown'
                 },
                 {
-                    label: 'Slide Out Right',
+                    label: __('Slide Out Right', 'gutenverse'),
                     value: 'slideInRight'
                 },
                 {
-                    label: 'Slide Out Down',
+                    label: __('Slide Out Down', 'gutenverse'),
                     value: 'slideInUp'
                 },
             ],
@@ -56,15 +56,15 @@ export const exitAnimationPanel = () => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Normal', '--gctd--'),
+                    label: __('Normal', 'gutenverse'),
                     value: '1000'
                 },
                 {
-                    label: __('Slow', '--gctd--'),
+                    label: __('Slow', 'gutenverse'),
                     value: '2000'
                 },
                 {
-                    label: __('Fast', '--gctd--'),
+                    label: __('Fast', 'gutenverse'),
                     value: '700'
                 },
             ]

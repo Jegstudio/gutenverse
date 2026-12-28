@@ -14,35 +14,35 @@ export const settingPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('First Name'),
+                    label: __('First Name', 'gutenverse'),
                     value: 'first_name'
                 },
                 {
-                    label: __('Last Name'),
+                    label: __('Last Name', 'gutenverse'),
                     value: 'last_name'
                 },
                 {
-                    label: __('First + Last Name'),
+                    label: __('First + Last Name', 'gutenverse'),
                     value: 'first_last'
                 },
                 {
-                    label: __('Last + First Name'),
+                    label: __('Last + First Name', 'gutenverse'),
                     value: 'last_first'
                 },
                 {
-                    label: __('Nick Name'),
+                    label: __('Nick Name', 'gutenverse'),
                     value: 'nick_name'
                 },
                 {
-                    label: __('Display Name'),
+                    label: __('Display Name', 'gutenverse'),
                     value: 'display_name'
                 },
                 {
-                    label: __('User Name'),
+                    label: __('User Name', 'gutenverse'),
                     value: 'user_name'
                 },
                 {
-                    label: __('None'),
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
             ],
@@ -53,31 +53,31 @@ export const settingPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('H1'),
+                    label: __('H1', 'gutenverse'),
                     value: 'h1'
                 },
                 {
-                    label: __('H2'),
+                    label: __('H2', 'gutenverse'),
                     value: 'h2'
                 },
                 {
-                    label: __('H3'),
+                    label: __('H3', 'gutenverse'),
                     value: 'h3'
                 },
                 {
-                    label: __('H4'),
+                    label: __('H4', 'gutenverse'),
                     value: 'h4'
                 },
                 {
-                    label: __('H5'),
+                    label: __('H5', 'gutenverse'),
                     value: 'h5'
                 },
                 {
-                    label: __('H6'),
+                    label: __('H6', 'gutenverse'),
                     value: 'h6'
                 },
                 {
-                    label: __('P'),
+                    label: __('P', 'gutenverse'),
                     value: 'p'
                 },
             ],

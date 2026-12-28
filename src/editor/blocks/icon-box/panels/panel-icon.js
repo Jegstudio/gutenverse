@@ -24,15 +24,15 @@ export const panelIcon = (props) => {
             options: [
                 {
                     value: 'none',
-                    label: 'None'
+                    label: __('None', 'gutenverse')
                 },
                 {
                     value: 'icon',
-                    label: 'Icon'
+                    label: __('Icon', 'gutenverse')
                 },
                 {
                     value: 'image',
-                    label: 'Image'
+                    label: __('Image', 'gutenverse')
                 },
                 {
                     value: 'svg',
@@ -126,15 +126,15 @@ export const panelIcon = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: 'None',
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: 'Alt from Image',
+                    label: __('Alt from Image', 'gutenverse'),
                     value: 'original'
                 },
                 {
-                    label: 'Custom Alt',
+                    label: __('Custom Alt', 'gutenverse'),
                     value: 'custom'
                 },
             ]
@@ -153,23 +153,23 @@ export const panelIcon = (props) => {
             options: [
                 {
                     value: 'fill',
-                    label: 'Default'
+                    label: __('Default', 'gutenverse')
                 },
                 {
                     value: 'contain',
-                    label: 'Contain'
+                    label: __('Contain', 'gutenverse')
                 },
                 {
                     value: 'cover',
-                    label: 'Cover'
+                    label: __('Cover', 'gutenverse')
                 },
                 {
                     value: 'none',
-                    label: 'None'
+                    label: __('None', 'gutenverse')
                 },
                 {
                     value: 'scale-down',
-                    label: 'Scale Down'
+                    label: __('Scale Down', 'gutenverse')
                 },
             ],
         },

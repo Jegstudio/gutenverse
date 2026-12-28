@@ -19,7 +19,7 @@ export const settingPanel = () => {
             component: SelectControl,
             options: [
                 {
-                    label: __('P'),
+                    label: __('P', 'gutenverse'),
                     value: 'p'
                 },
             ],

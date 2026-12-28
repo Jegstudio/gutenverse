@@ -41,19 +41,19 @@ export const generalPanel = (props) => {
             options: [
                 {
                     value: 'top',
-                    label: 'Top'
+                    label: __('Top', 'gutenverse')
                 },
                 {
                     value: 'left',
-                    label: 'Left'
+                    label: __('Left', 'gutenverse')
                 },
                 {
                     value: 'right',
-                    label: 'Right'
+                    label: __('Right', 'gutenverse')
                 },
                 {
                     value: 'bottom',
-                    label: 'Bottom'
+                    label: __('Bottom', 'gutenverse')
                 },
             ]
         },
@@ -88,11 +88,11 @@ export const generalPanel = (props) => {
                 },
                 {
                     value: 'div',
-                    label: 'Div'
+                    label: __('Div', 'gutenverse')
                 },
                 {
                     value: 'span',
-                    label: 'Span'
+                    label: __('Span', 'gutenverse')
                 },
                 {
                     value: 'p',
@@ -132,11 +132,11 @@ export const generalPanel = (props) => {
             options: [
                 {
                     value: 'left',
-                    label: 'From Left'
+                    label: __('From Left', 'gutenverse')
                 },
                 {
                     value: 'right',
-                    label: 'From Right'
+                    label: __('From Right', 'gutenverse')
                 },
             ]
         },

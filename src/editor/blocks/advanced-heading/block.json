@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/advanced-heading",
+	"textdomain": "gutenverse",
 	"title": "Advanced Heading",
 	"description": "Create more Advanced Heading with multiple options.",
 	"category": "gutenverse-element",

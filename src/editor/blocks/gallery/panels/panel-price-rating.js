@@ -17,11 +17,11 @@ export const priceRatingPanel = (props) => {
             options: [
                 {
                     value: 'all',
-                    label: __('All in One')
+                    label: __('All in One', 'gutenverse')
                 },
                 {
                     value: 'custom',
-                    label: __('Custom')
+                    label: __('Custom', 'gutenverse')
                 },
             ],
         },
@@ -53,11 +53,11 @@ export const priceRatingPanel = (props) => {
             options: [
                 {
                     value: 'price',
-                    label: 'Price'
+                    label: __('Price', 'gutenverse')
                 },
                 {
                     value: 'rating',
-                    label: 'Rating'
+                    label: __('Rating', 'gutenverse')
                 }
             ],
             onChange: ({ __priceRating }) => setSwitcher({ ...switcher, priceRating: __priceRating })
@@ -152,7 +152,7 @@ export const priceRatingPanel = (props) => {
         },
         {
             id: 'pricePositioningLeft',
-            label: __('Price Left Orientation', '--gctd--'),
+            label: __('Price Left Orientation', 'gutenverse'),
             component: SizeControl,
             allowDeviceControl: true,
             show: (!switcher.priceRating || switcher.priceRating === 'price'),
@@ -203,7 +203,7 @@ export const priceRatingPanel = (props) => {
         },
         {
             id: 'pricePositioningRight',
-            label: __('Price Right Orientation', '--gctd--'),
+            label: __('Price Right Orientation', 'gutenverse'),
             component: SizeControl,
             allowDeviceControl: true,
             show: (!switcher.priceRating || switcher.priceRating === 'price'),
@@ -254,7 +254,7 @@ export const priceRatingPanel = (props) => {
         },
         {
             id: 'pricePositioningTop',
-            label: __('Price Top Orientation', '--gctd--'),
+            label: __('Price Top Orientation', 'gutenverse'),
             component: SizeControl,
             allowDeviceControl: true,
             show: (!switcher.priceRating || switcher.priceRating === 'price'),
@@ -305,7 +305,7 @@ export const priceRatingPanel = (props) => {
         },
         {
             id: 'pricePositioningBottom',
-            label: __('Price Bottom Orientation', '--gctd--'),
+            label: __('Price Bottom Orientation', 'gutenverse'),
             component: SizeControl,
             allowDeviceControl: true,
             show: (!switcher.priceRating || switcher.priceRating === 'price'),
@@ -356,7 +356,7 @@ export const priceRatingPanel = (props) => {
         },
         {
             id: 'ratingPositioningLeft',
-            label: __('Rating Left Orientation', '--gctd--'),
+            label: __('Rating Left Orientation', 'gutenverse'),
             component: SizeControl,
             allowDeviceControl: true,
             show: switcher.priceRating === 'rating',
@@ -407,7 +407,7 @@ export const priceRatingPanel = (props) => {
         },
         {
             id: 'ratingPositioningRight',
-            label: __('Rating Right Orientation', '--gctd--'),
+            label: __('Rating Right Orientation', 'gutenverse'),
             component: SizeControl,
             allowDeviceControl: true,
             show: switcher.priceRating === 'rating',
@@ -458,7 +458,7 @@ export const priceRatingPanel = (props) => {
         },
         {
             id: 'ratingPositioningTop',
-            label: __('Rating Top Orientation', '--gctd--'),
+            label: __('Rating Top Orientation', 'gutenverse'),
             component: SizeControl,
             allowDeviceControl: true,
             show: switcher.priceRating === 'rating',
@@ -509,7 +509,7 @@ export const priceRatingPanel = (props) => {
         },
         {
             id: 'ratingPositioningBottom',
-            label: __('Rating Bottom Orientation', '--gctd--'),
+            label: __('Rating Bottom Orientation', 'gutenverse'),
             component: SizeControl,
             allowDeviceControl: true,
             show: switcher.priceRating === 'rating',

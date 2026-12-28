@@ -14,7 +14,7 @@ export const dividerPanel = (props) => {
             id: 'divider-notice',
             component: AlertControl,
             children: <>
-                <span>{__('This Panel Option Only Show If You Turn On "Show Divider" Option')}</span>
+                <span>{__('This Panel Option Only Show If You Turn On "Show Divider" Option', 'gutenverse')}</span>
             </>
         },
         {

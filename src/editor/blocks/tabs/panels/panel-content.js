@@ -9,19 +9,19 @@ export const contentPanel = () => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Horizontal'),
+                    label: __('Horizontal', 'gutenverse'),
                     value: 'horizontal'
                 },
                 {
-                    label: __('Vertical'),
+                    label: __('Vertical', 'gutenverse'),
                     value: 'vertical'
                 },
                 {
-                    label: __('Horizontal Center Align'),
+                    label: __('Horizontal Center Align', 'gutenverse'),
                     value: 'horizontal-center'
                 },
                 {
-                    label: __('Horizontal Right Align'),
+                    label: __('Horizontal Right Align', 'gutenverse'),
                     value: 'horizontal-right'
                 },
 

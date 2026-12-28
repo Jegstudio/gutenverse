@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/video",
+	"textdomain": "gutenverse",
 	"title": "Video",
 	"description": "Embed a video you want to share.",
 	"class_callback": "\\Gutenverse\\Block\\Video",

@@ -145,7 +145,7 @@ const IconListItemBlock = (props) => {
                         usingDynamic={true}
                         setPanelState={setPanelState}
                         panelState={iconListItemPanelState}
-                        title="Item Link"
+                        title={__("Item Link", 'gutenverse')}
                         panelIsClicked={panelIsClicked}
                         setPanelIsClicked={setPanelIsClicked}
                     />,
@@ -168,8 +168,8 @@ const IconListItemBlock = (props) => {
                 <RichTextComponent
                     classNames={`list-text ${hideIcon ? 'no-icon' : ''}`}
                     tagName={'span'}
-                    aria-label={__('List text')}
-                    placeholder={__('Add text…')}
+                    aria-label={__('List text', 'gutenverse')}
+                    placeholder={__('Add text…', 'gutenverse')}
                     onChange={(value) => setAttributes({ text: value })}
                     multiline={false}
                     setAttributes={setAttributes}

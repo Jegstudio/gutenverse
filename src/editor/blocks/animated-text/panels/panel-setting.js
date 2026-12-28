@@ -16,30 +16,30 @@ export const settingPanel = (props) => {
 
     const animationStyles = () => {
         const styles = [
-            { value: 'bend', label: __('Bend') },
-            { value: 'blinds', label: __('Blinds') },
-            { value: 'bounce', label: __('Bounce') },
-            { value: 'drop', label: __('Drop') },
-            { value: 'fade', label: __('Fade') },
-            { value: 'fall', label: __('Fall') },
-            { value: 'flip', label: __('Flip') },
-            { value: 'jump', label: __('Jump') },
-            { value: 'pop', label: __('Pop') },
-            { value: 'rising', label: __('Rising') },
-            { value: 'rubber-band', label: __('Rubber Band') },
-            { value: 'slide-down', label: __('Slide Down') },
-            { value: 'slide-left', label: __('Slide Left') },
-            { value: 'slide-right', label: __('Slide Right') },
-            { value: 'slide-up', label: __('Slide Up') },
-            { value: 'swing', label: __('Swing') },
-            { value: 'swirl', label: __('Swirl') },
-            { value: 'wave', label: __('Wave') },
-            { value: 'zoom', label: __('Zoom') },
-            { value: 'typing', label: __('Typing')},
+            { value: 'bend', label: __('Bend', 'gutenverse') },
+            { value: 'blinds', label: __('Blinds', 'gutenverse') },
+            { value: 'bounce', label: __('Bounce', 'gutenverse') },
+            { value: 'drop', label: __('Drop', 'gutenverse') },
+            { value: 'fade', label: __('Fade', 'gutenverse') },
+            { value: 'fall', label: __('Fall', 'gutenverse') },
+            { value: 'flip', label: __('Flip', 'gutenverse') },
+            { value: 'jump', label: __('Jump', 'gutenverse') },
+            { value: 'pop', label: __('Pop', 'gutenverse') },
+            { value: 'rising', label: __('Rising', 'gutenverse') },
+            { value: 'rubber-band', label: __('Rubber Band', 'gutenverse') },
+            { value: 'slide-down', label: __('Slide Down', 'gutenverse') },
+            { value: 'slide-left', label: __('Slide Left', 'gutenverse') },
+            { value: 'slide-right', label: __('Slide Right', 'gutenverse') },
+            { value: 'slide-up', label: __('Slide Up', 'gutenverse') },
+            { value: 'swing', label: __('Swing', 'gutenverse') },
+            { value: 'swirl', label: __('Swirl', 'gutenverse') },
+            { value: 'wave', label: __('Wave', 'gutenverse') },
+            { value: 'zoom', label: __('Zoom', 'gutenverse') },
+            { value: 'typing', label: __('Typing', 'gutenverse')},
             // { value: 'clip', label: __('Typing')},
         ];
         if (textType == 'default') {
-            styles.unshift({ value: 'none', label: __('None') });
+            styles.unshift({ value: 'none', label: __('None', 'gutenverse') });
         }
         return styles;
     };
@@ -51,15 +51,15 @@ export const settingPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Default', 'none'),
+                    label: __('Default', 'gutenverse'),
                     value: 'default',
                 },
                 {
-                    label: __('Rotation'),
+                    label: __('Rotation', 'gutenverse'),
                     value: 'rotation',
                 },
                 {
-                    label: __('Highlighted'),
+                    label: __('Highlighted', 'gutenverse'),
                     value: 'highlighted',
                 },
             ]
@@ -70,31 +70,31 @@ export const settingPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('H1'),
+                    label: __('H1', 'gutenverse'),
                     value: 'h1'
                 },
                 {
-                    label: __('H2'),
+                    label: __('H2', 'gutenverse'),
                     value: 'h2'
                 },
                 {
-                    label: __('H3'),
+                    label: __('H3', 'gutenverse'),
                     value: 'h3'
                 },
                 {
-                    label: __('H4'),
+                    label: __('H4', 'gutenverse'),
                     value: 'h4'
                 },
                 {
-                    label: __('H5'),
+                    label: __('H5', 'gutenverse'),
                     value: 'h5'
                 },
                 {
-                    label: __('H6'),
+                    label: __('H6', 'gutenverse'),
                     value: 'h6'
                 },
                 {
-                    label: __('SPAN'),
+                    label: __('SPAN', 'gutenverse'),
                     value: 'span'
                 },
             ],
@@ -190,7 +190,7 @@ export const settingPanel = (props) => {
         {
             id: 'animationDuration',
             show: style !== 'none',
-            label: showLetterSpeed() && textType !== 'highlighted'? __('Letter Speed In') : __('Animation Duration', 'gutenverse'),
+            label: showLetterSpeed() && textType !== 'highlighted'? __('Letter Speed In', 'gutenverse') : __('Animation Duration', 'gutenverse'),
             component: RangeControl,
             min: 0,
             max: 10000,
@@ -200,7 +200,7 @@ export const settingPanel = (props) => {
         {
             id: 'transitionDuration',
             show: style !== 'none',
-            label: showLetterSpeed() && textType !== 'highlighted'? __('Letter Speed Out') : __('Transition Duration', 'gutenverse'),
+            label: showLetterSpeed() && textType !== 'highlighted'? __('Letter Speed Out', 'gutenverse') : __('Transition Duration', 'gutenverse'),
             component: RangeControl,
             min: 0,
             max: 10000,
@@ -259,15 +259,15 @@ export const settingPanel = (props) => {
             allowDeviceControl: true,
             options: [
                 {
-                    label: __('Top'),
+                    label: __('Top', 'gutenverse'),
                     value: 'flex-start'
                 },
                 {
-                    label: __('Middle'),
+                    label: __('Middle', 'gutenverse'),
                     value: 'center'
                 },
                 {
-                    label: __('Bottom'),
+                    label: __('Bottom', 'gutenverse'),
                     value: 'flex-end'
                 },
             ],

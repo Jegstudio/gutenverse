@@ -82,31 +82,31 @@ export const settingPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('H1'),
+                    label: __('H1', 'gutenverse'),
                     value: 'h1'
                 },
                 {
-                    label: __('H2'),
+                    label: __('H2', 'gutenverse'),
                     value: 'h2'
                 },
                 {
-                    label: __('H3'),
+                    label: __('H3', 'gutenverse'),
                     value: 'h3'
                 },
                 {
-                    label: __('H4'),
+                    label: __('H4', 'gutenverse'),
                     value: 'h4'
                 },
                 {
-                    label: __('H5'),
+                    label: __('H5', 'gutenverse'),
                     value: 'h5'
                 },
                 {
-                    label: __('H6'),
+                    label: __('H6', 'gutenverse'),
                     value: 'h6'
                 },
                 {
-                    label: __('P'),
+                    label: __('P', 'gutenverse'),
                     value: 'p'
                 },
             ],
@@ -117,19 +117,19 @@ export const settingPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('None'),
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: __('Home URL'),
+                    label: __('Home URL', 'gutenverse'),
                     value: 'home'
                 },
                 {
-                    label: __('Post URL'),
+                    label: __('Post URL', 'gutenverse'),
                     value: 'post'
                 },
                 {
-                    label: __('Custom URL'),
+                    label: __('Custom URL', 'gutenverse'),
                     value: 'custom'
                 }
             ],

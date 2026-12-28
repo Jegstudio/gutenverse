@@ -39,11 +39,11 @@ export const panelAccordion = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'active',
-                    label: 'Active'
+                    label: __('Active', 'gutenverse')
                 }
             ],
             onChange: ({ __accBorderHover }) => setSwitcher({ ...switcher, accBorder: __accBorderHover })

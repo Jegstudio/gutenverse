@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/post-terms",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Post_Terms",
 	"title": "Post Terms",
 	"description": "Show the categories/tags of a single post.",

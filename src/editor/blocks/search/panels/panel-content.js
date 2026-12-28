@@ -33,11 +33,11 @@ export const contentPanel = props => {
             allowDeviceControl: true,
             options: [
                 {
-                    label: 'Inline',
+                    label: __('Inline', 'gutenverse'),
                     value: 'fit-content'
                 },
                 {
-                    label: 'Full WIdth',
+                    label: __('Full WIdth', 'gutenverse'),
                     value: '100%'
                 },
             ],

@@ -15,7 +15,7 @@ export const iconPanel = (props) => {
             id: 'icon-notice',
             component: AlertControl,
             children: <>
-                <span>{__('This Panel Option Only Show If You Turn On "Show Icon" Option')}</span>
+                <span>{__('This Panel Option Only Show If You Turn On "Show Icon" Option', 'gutenverse')}</span>
             </>
         },
         {
@@ -131,11 +131,11 @@ export const iconPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __iconSwitch }) => setSwitcher({ ...switcher, iconSwitch: __iconSwitch })

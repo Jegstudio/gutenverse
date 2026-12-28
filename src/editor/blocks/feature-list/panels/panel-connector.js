@@ -11,7 +11,7 @@ export const connectorPanel = (props) => {
             id: 'connector-notice',
             component: AlertControl,
             children: <>
-                <span>{__('This Panel Option Only Show If You Turn On "Show Connector" Option')}</span>
+                <span>{__('This Panel Option Only Show If You Turn On "Show Connector" Option', 'gutenverse')}</span>
             </>
         },
         {
@@ -21,19 +21,19 @@ export const connectorPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Default/Solid'),
+                    label: __('Default/Solid', 'gutenverse'),
                     value: 'solid'
                 },
                 {
-                    label: __('Dotted'),
+                    label: __('Dotted', 'gutenverse'),
                     value: 'dotted'
                 },
                 {
-                    label: __('Dashed'),
+                    label: __('Dashed', 'gutenverse'),
                     value: 'dashed'
                 },
                 {
-                    label: __('Double'),
+                    label: __('Double', 'gutenverse'),
                     value: 'double'
                 },
             ],

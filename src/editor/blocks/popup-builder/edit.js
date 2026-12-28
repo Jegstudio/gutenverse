@@ -170,7 +170,7 @@ const PopupBuilder = (props) => {
                     onChange={setVideoSrc}
                     withoutInteractiveFormatting
                 />
-                <Button isPrimary onClick={() => setAttributes({ popupVideoSrc: videoSrc })}>{__('Render Video')}</Button>
+                <Button isPrimary onClick={() => setAttributes({ popupVideoSrc: videoSrc })}>{__('Render Video', 'gutenverse')}</Button>
             </div>
         </div>;
     };

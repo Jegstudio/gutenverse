@@ -100,19 +100,19 @@ export const containerPanel = (props) => {
             allowDeviceControl: true,
             options: [
                 {
-                    label: 'Default',
+                    label: __('Default', 'gutenverse'),
                     value: 'default'
                 },
                 {
-                    label: 'Start',
+                    label: __('Start', 'gutenverse'),
                     value: 'start'
                 },
                 {
-                    label: 'Center',
+                    label: __('Center', 'gutenverse'),
                     value: 'center'
                 },
                 {
-                    label: 'End',
+                    label: __('End', 'gutenverse'),
                     value: 'end'
                 },
             ],
@@ -124,19 +124,19 @@ export const containerPanel = (props) => {
             allowDeviceControl: true,
             options: [
                 {
-                    label: 'Default',
+                    label: __('Default', 'gutenverse'),
                     value: 'default'
                 },
                 {
-                    label: 'Top',
+                    label: __('Top', 'gutenverse'),
                     value: 'start'
                 },
                 {
-                    label: 'Middle',
+                    label: __('Middle', 'gutenverse'),
                     value: 'center'
                 },
                 {
-                    label: 'Bottom',
+                    label: __('Bottom', 'gutenverse'),
                     value: 'end'
                 },
             ],

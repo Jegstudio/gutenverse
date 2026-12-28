@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/popup-container",
+	"textdomain": "gutenverse",
 	"title": "Popup Container",
 	"description": "Build Popup using gutenverse popup container.",
 	"category": "gutenverse-structure",

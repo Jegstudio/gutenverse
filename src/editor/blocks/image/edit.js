@@ -230,7 +230,7 @@ const ImageBlock = compose(
                 usingDynamic={true}
                 setPanelState={setPanelState}
                 panelState={imagePanelState}
-                title="Item Link"
+                title={__("Item Link", 'gutenverse')}
                 panelIsClicked={panelIsClicked}
                 setPanelIsClicked={setPanelIsClicked}
             />,

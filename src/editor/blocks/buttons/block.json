@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/buttons",
+	"textdomain": "gutenverse",
 	"title": "Multi Buttons",
 	"description": "Add a collection of beautiful and interactive action buttons.",
 	"category": "gutenverse-element",

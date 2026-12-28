@@ -162,9 +162,9 @@ class Mail {
 
 					if ( $admin && ! empty( $form_entry['browser-data'] ) ) {
 						echo "<tr bgcolor='#EAF2FA'><td colspan='3'><strong>" . esc_html__( 'Browser Info', 'gutenverse' ) . '</strong></td></tr>';
-						echo "<tr bgcolor='#FFFFFF'><td colspan='2'><strong>IP Address</strong></td>";
+						echo "<tr bgcolor='#FFFFFF'><td colspan='2'><strong>" . esc_html__( 'IP Address', 'gutenverse' ) . "</strong></td>";
 						echo "<td width='20'>" . esc_html( $form_entry['browser-data']['ip'] ) . '</td></tr>';
-						echo "<tr bgcolor='#FFFFFF'><td colspan='2'><strong>Browser Data</strong></td>";
+						echo "<tr bgcolor='#FFFFFF'><td colspan='2'><strong>" . esc_html__( 'Browser Data', 'gutenverse' ) . "</strong></td>";
 						echo "<td width='20'>" . esc_html( $form_entry['browser-data']['user_agent'] ) . '</td></tr>';
 					}
 

@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/tabs",
+	"textdomain": "gutenverse",
 	"title": "Tabs",
 	"description": "Create content inside a tab block.",
 	"category": "gutenverse-element",

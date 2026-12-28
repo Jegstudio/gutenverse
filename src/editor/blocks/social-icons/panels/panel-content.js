@@ -87,15 +87,15 @@ export const contentPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Square'),
+                    label: __('Square', 'gutenverse'),
                     value: 'square'
                 },
                 {
-                    label: __('Rounded'),
+                    label: __('Rounded', 'gutenverse'),
                     value: 'rounded'
                 },
                 {
-                    label: __('Circle'),
+                    label: __('Circle', 'gutenverse'),
                     value: 'circle'
                 },
             ],

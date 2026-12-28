@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/taxonomy-list",
+	"textdomain": "gutenverse",
 	"title": "Taxonomy List",
 	"description": "Create a list choosen taxonomy",
 	"class_callback": "\\Gutenverse\\Block\\Taxonomy_List",

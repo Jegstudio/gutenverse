@@ -15,7 +15,7 @@ export const avatarStylePanel = (props) => {
                 id: 'sticky-notice',
                 component: AlertControl,
                 children: <>
-                    <span>{__('Avatar disabled. The Avatar panel will be hidden.')}</span>
+                    <span>{__('Avatar disabled. The Avatar panel will be hidden.', 'gutenverse')}</span>
                 </>
             },
         ];

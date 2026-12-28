@@ -1,4 +1,5 @@
 
+import { __ } from '@wordpress/i18n';
 import { InnerBlocks, useBlockProps } from '@wordpress/block-editor';
 import { classnames } from 'gutenverse-core/components';
 import { withMouseMoveEffectScript } from 'gutenverse-core/hoc';
@@ -40,7 +41,7 @@ const SaveSocialShare = compose(
         <button
             className="gutenverse-share-more-toggle"
             type="button"
-            aria-label="Show more share options"
+            aria-label={__("Show more share options", 'gutenverse')}
             aria-expanded="false"
             data-visible-button-count={visibleButtonCount}
         >

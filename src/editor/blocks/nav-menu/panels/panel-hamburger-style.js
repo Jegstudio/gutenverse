@@ -162,11 +162,11 @@ export const hamburgerStyle = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __hamburgerState }) => setSwitcher({ ...switcher, hamburgerState: __hamburgerState })
@@ -324,7 +324,7 @@ export const hamburgerStyle = (props) => {
         {
             id: 'closeIconHeading',
             component: HeadingControl,
-            label: __('Close Icon')
+            label: __('Close Icon', 'gutenverse')
         },
         {
             id: 'closeWidth',
@@ -456,11 +456,11 @@ export const hamburgerStyle = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __closeState }) => setSwitcher({ ...switcher, closeState: __closeState })

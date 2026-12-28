@@ -74,15 +74,15 @@ export const inputPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
                 {
                     value: 'focus',
-                    label: 'Focus'
+                    label: __('Focus', 'gutenverse')
                 }
             ],
             onChange: ({ __itemState }) => setSwitcher({ ...switcher, inputState: __itemState })
@@ -288,11 +288,11 @@ export const inputPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __inputAreaHover }) => setSwitcher({ ...switcher, inputAreaHover: __inputAreaHover })

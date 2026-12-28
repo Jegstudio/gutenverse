@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/social-icon",
+	"textdomain": "gutenverse",
 	"title": "Social Icon Item",
 	"parent": ["gutenverse/social-icons"],
 	"description": "Show social networks link to your website visitors.",

@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/nav-menu",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Nav_Menu",
 	"title": "Nav Menu",
 	"description": "Create a navigation menu for your visitor to explore your website.",

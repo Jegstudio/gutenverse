@@ -71,15 +71,15 @@ export const linkTypographyPanel = (props) => {
             options: [
                 {
                     value: 'userName',
-                    label: 'User'
+                    label: __('User', 'gutenverse')
                 },
                 {
                     value: 'date',
-                    label: 'Date'
+                    label: __('Date', 'gutenverse')
                 },
                 {
                     value: 'reply',
-                    label: 'Reply'
+                    label: __('Reply', 'gutenverse')
                 }
             ],
             onChange: ({ __linkType }) => setSwitcher({ ...switcher, linkType: __linkType })

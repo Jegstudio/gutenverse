@@ -1,3 +1,4 @@
+import { escapeHTML } from '@wordpress/escape-html';
 import { __ } from '@wordpress/i18n';
 import { BackgroundControl, BorderResponsiveControl, RangeControl, RepeaterControl, SelectControl, SizeControl, SwitchControl } from 'gutenverse-core/controls';
 import { featureListGetBlockStyle } from '../styles/block-style';
@@ -16,11 +17,11 @@ export const iconWrapperPanel = (props) => {
             options: [
                 {
                     value: 'all',
-                    label: 'All'
+                    label: __('All', 'gutenverse')
                 },
                 {
                     value: 'single',
-                    label: 'Single'
+                    label: __('Single', 'gutenverse')
                 }
             ],
             onChange: ({ __iconWrapperStyleSwitch }) => setSwitcher({ ...switcher, iconWrapperStyleSwitch: __iconWrapperStyleSwitch })
@@ -133,15 +134,15 @@ export const iconWrapperPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Start'),
+                    label: __('Start', 'gutenverse'),
                     value: 'start'
                 },
                 {
-                    label: __('Center'),
+                    label: __('Center', 'gutenverse'),
                     value: 'center'
                 },
                 {
-                    label: __('End'),
+                    label: __('End', 'gutenverse'),
                     value: 'end'
                 },
             ],
@@ -153,15 +154,15 @@ export const iconWrapperPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Top'),
+                    label: __('Top', 'gutenverse'),
                     value: 'start'
                 },
                 {
-                    label: __('Middle'),
+                    label: __('Middle', 'gutenverse'),
                     value: 'center'
                 },
                 {
-                    label: __('Bottom'),
+                    label: __('Bottom', 'gutenverse'),
                     value: 'end'
                 },
             ],
@@ -173,11 +174,11 @@ export const iconWrapperPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __allIconWrapperStyleSwitch }) => setSwitcher({ ...switcher, allIconWrapperStyleSwitch: __allIconWrapperStyleSwitch })
@@ -241,7 +242,7 @@ export const iconWrapperPanel = (props) => {
         {
             id: 'featureList',
             component: RepeaterControl,
-            titleFormat: '<strong><%= value.title ? value.title : "Feature List" %></strong>',
+            titleFormat: value => '<strong>' + (value.title || escapeHTML(__('Feature List', 'gutenverse'))) + '</strong>',
             isAddNew: false,
             show: switcher.iconWrapperStyleSwitch === 'single',
             options: [
@@ -251,11 +252,11 @@ export const iconWrapperPanel = (props) => {
                     options: [
                         {
                             value: 'normal',
-                            label: 'Normal'
+                            label: __('Normal', 'gutenverse')
                         },
                         {
                             value: 'hover',
-                            label: 'Hover'
+                            label: __('Hover', 'gutenverse')
                         }
                     ],
                     onChange: ({ __singleIconWrapperStyleSwitch }) => setSwitcher({ ...switcher, singleIconWrapperStyleSwitch: __singleIconWrapperStyleSwitch })

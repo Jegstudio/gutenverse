@@ -1,6 +1,7 @@
+import { __ } from '@wordpress/i18n';
 import { getBlockType, registerBlockType } from '@wordpress/blocks';
 import { isBlockActive } from 'gutenverse-core/helper';
-import { updateBlockList } from 'gutenverse-core/editor-helper';
+import { getBlockRegistrationSettings, updateBlockList } from 'gutenverse-core/editor-helper';
 import { addFilter } from '@wordpress/hooks';
 import { IconAdvanceButtonSVG, IconAdvanceTabsSVG, IconImageMarqueeSVG, IconLottieSVG, IconMegaMenuSVG, IconPostCarouselSVG, IconTextMarqueSVG } from '../assets/icon';
 import { plainGeneratorFunction } from './components/styling/generate-css';
@@ -14,7 +15,7 @@ addFilter(
         return [
             {
                 name: 'gutenverse/lottie',
-                title: 'Lottie',
+                title: __('Lottie', 'gutenverse'),
                 category: 'gutenverse-element',
                 icon: <IconLottieSVG />,
                 pro: true,
@@ -24,7 +25,7 @@ addFilter(
             },
             {
                 name: 'gutenverse/mega-menu',
-                title: 'Mega Menu',
+                title: __('Mega Menu', 'gutenverse'),
                 category: 'gutenverse-element',
                 icon: <IconMegaMenuSVG />,
                 pro: true,
@@ -34,7 +35,7 @@ addFilter(
             },
             {
                 name: 'gutenverse/advance-button',
-                title: 'Advance Button',
+                title: __('Advance Button', 'gutenverse'),
                 category: 'gutenverse-element',
                 icon: <IconAdvanceButtonSVG />,
                 pro: true,
@@ -44,7 +45,7 @@ addFilter(
             },
             {
                 name: 'gutenverse-pro/advance-tabs',
-                title: 'Advance Tabs',
+                title: __('Advance Tabs', 'gutenverse'),
                 category: 'gutenverse-element',
                 icon: <IconAdvanceTabsSVG />,
                 pro: true,
@@ -54,7 +55,7 @@ addFilter(
             },
             {
                 name: 'gutenverse/text-marque',
-                title: 'Text Marque',
+                title: __('Text Marque', 'gutenverse'),
                 category: 'gutenverse-element',
                 icon: <IconTextMarqueSVG />,
                 pro: true,
@@ -64,7 +65,7 @@ addFilter(
             },
             {
                 name: 'gutenverse/image-marque',
-                title: 'Image Marque',
+                title: __('Image Marque', 'gutenverse'),
                 category: 'gutenverse-element',
                 icon: <IconImageMarqueeSVG />,
                 pro: true,
@@ -74,7 +75,7 @@ addFilter(
             },
             {
                 name: 'gutenverse/post-carousel',
-                title: 'Post Carousel',
+                title: __('Post Carousel', 'gutenverse'),
                 category: 'gutenverse-post',
                 icon: <IconPostCarouselSVG />,
                 pro: true,
@@ -105,7 +106,7 @@ const registerBlocks = () => {
             name && updateBlockList({ name, settings, metadata });
 
             if (window?.GutenverseConfig && name && !getBlockType(name) && isBlockActive(name)) {
-                registerBlockType(name, {
+                registerBlockType(name, getBlockRegistrationSettings?.(name, settings, metadata) ?? {
                     ...settings,
                     ...metadata
                 });

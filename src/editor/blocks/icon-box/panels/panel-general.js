@@ -19,7 +19,7 @@ export const panelGeneral = (props) => {
             id: 'childNotice',
             component: AlertControl,
             children: <>
-                <span>{__('If you include a button within this block, the body link feature will be disabled. This is because you cannot have a link inside another link.')}</span>
+                <span>{__('If you include a button within this block, the body link feature will be disabled. This is because you cannot have a link inside another link.', 'gutenverse')}</span>
             </>
         },
         {
@@ -47,19 +47,19 @@ export const panelGeneral = (props) => {
             options: [
                 {
                     value: 'top',
-                    label: 'Top'
+                    label: __('Top', 'gutenverse')
                 },
                 {
                     value: 'left',
-                    label: 'Left'
+                    label: __('Left', 'gutenverse')
                 },
                 {
                     value: 'right',
-                    label: 'Right'
+                    label: __('Right', 'gutenverse')
                 },
                 {
                     value: 'bottom',
-                    label: 'Bottom'
+                    label: __('Bottom', 'gutenverse')
                 },
             ]
         },
@@ -72,19 +72,19 @@ export const panelGeneral = (props) => {
             options: [
                 {
                     value: 'top',
-                    label: 'Top'
+                    label: __('Top', 'gutenverse')
                 },
                 {
                     value: 'left',
-                    label: 'Left'
+                    label: __('Left', 'gutenverse')
                 },
                 {
                     value: 'right',
-                    label: 'Right'
+                    label: __('Right', 'gutenverse')
                 },
                 {
                     value: 'bottom',
-                    label: 'Bottom'
+                    label: __('Bottom', 'gutenverse')
                 }
             ],
         },
@@ -177,31 +177,31 @@ export const panelGeneral = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('H1'),
+                    label: __('H1', 'gutenverse'),
                     value: 'h1'
                 },
                 {
-                    label: __('H2'),
+                    label: __('H2', 'gutenverse'),
                     value: 'h2'
                 },
                 {
-                    label: __('H3'),
+                    label: __('H3', 'gutenverse'),
                     value: 'h3'
                 },
                 {
-                    label: __('H4'),
+                    label: __('H4', 'gutenverse'),
                     value: 'h4'
                 },
                 {
-                    label: __('H5'),
+                    label: __('H5', 'gutenverse'),
                     value: 'h5'
                 },
                 {
-                    label: __('H6'),
+                    label: __('H6', 'gutenverse'),
                     value: 'h6'
                 },
                 {
-                    label: __('SPAN'),
+                    label: __('SPAN', 'gutenverse'),
                     value: 'span'
                 },
             ],
@@ -228,27 +228,27 @@ export const panelGeneral = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: 'Top Left',
+                    label: __('Top Left', 'gutenverse'),
                     value: 'topleft'
                 },
                 {
-                    label: 'Top Center',
+                    label: __('Top Center', 'gutenverse'),
                     value: 'topcenter'
                 },
                 {
-                    label: 'Top Right',
+                    label: __('Top Right', 'gutenverse'),
                     value: 'topright'
                 },
                 {
-                    label: 'Bottom Left',
+                    label: __('Bottom Left', 'gutenverse'),
                     value: 'bottomleft'
                 },
                 {
-                    label: 'Bottom Center',
+                    label: __('Bottom Center', 'gutenverse'),
                     value: 'bottomcenter'
                 },
                 {
-                    label: 'Bottom Right',
+                    label: __('Bottom Right', 'gutenverse'),
                     value: 'bottomright'
                 },
             ]

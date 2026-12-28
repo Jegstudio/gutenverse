@@ -14,15 +14,15 @@ export const captionPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: 'None',
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: 'Caption from Image',
+                    label: __('Caption from Image', 'gutenverse'),
                     value: 'original'
                 },
                 {
-                    label: 'Custom Caption',
+                    label: __('Custom Caption', 'gutenverse'),
                     value: 'custom'
                 },
             ]

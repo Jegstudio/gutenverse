@@ -1,3 +1,4 @@
+import { escapeHTML } from '@wordpress/escape-html';
 import { __ } from '@wordpress/i18n';
 import { CheckboxControl, ImageControl, RangeControl, RepeaterControl, SelectControl, TextareaControl, TextControl } from 'gutenverse-core/controls';
 import { getDefaultImageLoadRepeater } from '../../../helper';
@@ -7,7 +8,7 @@ export const galleryPanel = () => {
         {
             id: 'images',
             component: RepeaterControl,
-            titleFormat: '<strong><%= value.title ? value.title : "Gallery Item" %></strong>',
+            titleFormat: value => '<strong>' + (value.title || escapeHTML(__('Gallery Item', 'gutenverse'))) + '</strong>',
             repeaterDefault: {
                 id: '',
                 title: '',

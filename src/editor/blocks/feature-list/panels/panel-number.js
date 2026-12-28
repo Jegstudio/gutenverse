@@ -1,3 +1,4 @@
+import { escapeHTML } from '@wordpress/escape-html';
 import { __ } from '@wordpress/i18n';
 import { ColorControl, RepeaterControl, SwitchControl, TypographyControl } from 'gutenverse-core/controls';
 import { featureListGetBlockStyle } from '../styles/block-style';
@@ -17,11 +18,11 @@ export const numberPanel = (props) => {
             options: [
                 {
                     value: 'all',
-                    label: 'All'
+                    label: __('All', 'gutenverse')
                 },
                 {
                     value: 'single',
-                    label: 'Single'
+                    label: __('Single', 'gutenverse')
                 }
             ],
             onChange: ({ __numberStyleSwitch }) => setSwitcher({ ...switcher, numberStyleSwitch: __numberStyleSwitch })
@@ -39,11 +40,11 @@ export const numberPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __allNumberStyleSwitch }) => setSwitcher({ ...switcher, allNumberStyleSwitch: __allNumberStyleSwitch })
@@ -89,7 +90,7 @@ export const numberPanel = (props) => {
         {
             id: 'featureList',
             component: RepeaterControl,
-            titleFormat: '<strong><%= value.title ? value.title : "Feature List" %></strong>',
+            titleFormat: value => '<strong>' + (value.title || escapeHTML(__('Feature List', 'gutenverse'))) + '</strong>',
             isAddNew: false,
             show: switcher.numberStyleSwitch === 'single',
             options: [
@@ -104,11 +105,11 @@ export const numberPanel = (props) => {
                     options: [
                         {
                             value: 'normal',
-                            label: 'Normal'
+                            label: __('Normal', 'gutenverse')
                         },
                         {
                             value: 'hover',
-                            label: 'Hover'
+                            label: __('Hover', 'gutenverse')
                         }
                     ],
                     onChange: ({ __singleNumberStyleSwitch }) => setSwitcher({ ...switcher, singleNumberStyleSwitch: __singleNumberStyleSwitch })

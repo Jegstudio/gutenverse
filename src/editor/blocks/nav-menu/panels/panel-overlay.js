@@ -68,11 +68,11 @@ export const overlayPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('None'),
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: __('Auto'),
+                    label: __('Auto', 'gutenverse'),
                     value: 'auto'
                 },
             ],

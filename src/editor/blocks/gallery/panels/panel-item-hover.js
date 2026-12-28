@@ -122,7 +122,7 @@ export const itemHoverPanel = (props) => {
         {
             id: 'submenuTitleSplitter',
             component: HeadingControl,
-            label: __('Title Style')
+            label: __('Title Style', 'gutenverse')
         },
         {
             id: 'itemHoverTitleColor',
@@ -210,7 +210,7 @@ export const itemHoverPanel = (props) => {
         {
             id: 'submenuContentSplitter',
             component: HeadingControl,
-            label: __('Content Style')
+            label: __('Content Style', 'gutenverse')
         },
         {
             id: 'itemHoverContentColor',

@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/post-excerpt",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Post_Excerpt",
 	"title": "Post Excerpt",
 	"description": "Show the short summary of a single post.",

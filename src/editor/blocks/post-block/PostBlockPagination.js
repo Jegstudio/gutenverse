@@ -1,3 +1,4 @@
+import { __ } from '@wordpress/i18n';
 import { renderIcon } from 'gutenverse-core/helper';
 
 const PostBlockPagination = (props) => {
@@ -47,7 +48,7 @@ const PostBlockPagination = (props) => {
                     href="javascript:void(0);"
                     data-href="#"
                     className={`btn-pagination prev ${currentPage === 1 ? 'disabled' : ''}`}
-                    title="Prev"
+                    title={__("Prev", 'gutenverse')}
                 >
                     {renderIcon(paginationPrevIcon, paginationPrevIconType, paginationPrevIconSVG)}{' '}
                     {paginationPrevNextText ? paginationPrevText : ''}
@@ -56,7 +57,7 @@ const PostBlockPagination = (props) => {
                     href="javascript:void(0);"
                     data-href="#"
                     className={`btn-pagination next ${currentPage >= totalPages ? 'disabled' : ''}`}
-                    title="Next"
+                    title={__("Next", 'gutenverse')}
                 >
                     {paginationPrevNextText ? paginationNextText : ''}{' '}
                     {renderIcon(paginationNextIcon, paginationNextIconType, paginationNextIconSVG)}
@@ -135,7 +136,7 @@ const PostBlockPagination = (props) => {
                     href="javascript:void(0);"
                     data-href="#"
                     className={`btn-pagination prev ${currentPage === 1 ? 'disabled' : ''}`}
-                    title="Prev"
+                    title={__("Prev", 'gutenverse')}
                 >
                     {renderIcon(paginationPrevIcon, paginationPrevIconType, paginationPrevIconSVG)}{' '}
                     {paginationPrevNextText ? paginationPrevText : ''}
@@ -145,7 +146,7 @@ const PostBlockPagination = (props) => {
                     href="javascript:void(0);"
                     data-href="#"
                     className={`btn-pagination next ${currentPage >= totalPages ? 'disabled' : ''}`}
-                    title="Next"
+                    title={__("Next", 'gutenverse')}
                 >
                     {paginationPrevNextText ? paginationNextText : ''}{' '}
                     {renderIcon(paginationNextIcon, paginationNextIconType, paginationNextIconSVG)}

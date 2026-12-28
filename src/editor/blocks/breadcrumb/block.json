@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/breadcrumb",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Breadcrumb",
 	"title": "Breadcrumb",
 	"description": "Display a navigation breadcrumb for easier site navigation.",

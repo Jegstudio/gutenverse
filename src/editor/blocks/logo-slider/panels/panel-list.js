@@ -85,15 +85,15 @@ export const panelList = () => {
                 options: [
                     {
                         value: 'default',
-                        label: 'Default'
+                        label: __('Default', 'gutenverse')
                     },
                     {
                         value: 'full',
-                        label: 'Full Width (100%)'
+                        label: __('Full Width (100%)', 'gutenverse')
                     },
                     {
                         value: 'custom',
-                        label: 'Custom'
+                        label: __('Custom', 'gutenverse')
                     }
                 ]
             }),

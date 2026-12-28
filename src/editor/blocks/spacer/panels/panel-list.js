@@ -47,7 +47,7 @@ export const panelList = () => {
             tabRole: TabStyle
         },
         {
-            title: __('Pointer Event', '--gctd--'),
+            title: __('Pointer Event', 'gutenverse'),
             initialOpen: false,
             panelArray: pointerEventPanel,
             tabRole: TabStyle

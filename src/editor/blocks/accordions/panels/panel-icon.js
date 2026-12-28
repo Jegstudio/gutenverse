@@ -13,7 +13,7 @@ export const panelIcon = (props) => {
     return [
         {
             id: 'iconPosition',
-            label: __('Icon Position'),
+            label: __('Icon Position', 'gutenverse'),
             component: SelectControl,
             options: [
                 {

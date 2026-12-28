@@ -20,7 +20,7 @@ export const linkPanel = (props) => {
                     icon: <AlignLeft />,
                 },
                 {
-                    label: __('Align Center', 'gutenver se'),
+                    label: __('Align Center', 'gutenverse'),
                     value: 'center',
                     icon: <AlignCenter />,
                 },
@@ -195,11 +195,11 @@ export const linkPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __hoverSwitch }) => setSwitcher({ ...switcher, hoverSwitch: __hoverSwitch })

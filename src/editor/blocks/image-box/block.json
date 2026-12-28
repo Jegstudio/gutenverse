@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/image-box",
+	"textdomain": "gutenverse",
 	"title": "Image Box",
 	"description": "Add an information section with image box.",
 	"class_callback": "\\Gutenverse\\Block\\Image_Box",

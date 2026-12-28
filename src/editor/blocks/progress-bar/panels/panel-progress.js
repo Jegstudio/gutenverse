@@ -11,39 +11,39 @@ export const progressPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: 'Default',
+                    label: __('Default', 'gutenverse'),
                     value: 'default'
                 },
                 {
-                    label: 'Inner Content',
+                    label: __('Inner Content', 'gutenverse'),
                     value: 'inner-content'
                 },
                 {
-                    label: 'Bar Shadow',
+                    label: __('Bar Shadow', 'gutenverse'),
                     value: 'bar-shadow'
                 },
                 {
-                    label: 'Tooltip',
+                    label: __('Tooltip', 'gutenverse'),
                     value: 'tooltip-style'
                 },
                 {
-                    label: 'Tooltip Box',
+                    label: __('Tooltip Box', 'gutenverse'),
                     value: 'tooltip-box'
                 },
                 {
-                    label: 'Tooltip Rounded',
+                    label: __('Tooltip Rounded', 'gutenverse'),
                     value: 'tooltip-rounded'
                 },
                 {
-                    label: 'Tooltip Circle',
+                    label: __('Tooltip Circle', 'gutenverse'),
                     value: 'tooltip-circle'
                 },
                 {
-                    label: 'Switch',
+                    label: __('Switch', 'gutenverse'),
                     value: 'switch'
                 },
                 {
-                    label: 'Ribbon',
+                    label: __('Ribbon', 'gutenverse'),
                     value: 'ribbon'
                 },
             ]

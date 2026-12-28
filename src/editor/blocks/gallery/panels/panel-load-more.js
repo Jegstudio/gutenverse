@@ -43,11 +43,11 @@ export const loadMorePanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Before'),
+                    label: __('Before', 'gutenverse'),
                     value: 'before'
                 },
                 {
-                    label: __('After'),
+                    label: __('After', 'gutenverse'),
                     value: 'after'
                 },
             ]

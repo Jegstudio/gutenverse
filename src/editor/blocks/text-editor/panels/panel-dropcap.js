@@ -98,31 +98,31 @@ export const panelDropcap = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Default'),
+                    label: __('Default', 'gutenverse'),
                     value: 'default'
                 },
                 {
-                    label: __('None'),
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: __('Solid'),
+                    label: __('Solid', 'gutenverse'),
                     value: 'solid'
                 },
                 {
-                    label: __('Double'),
+                    label: __('Double', 'gutenverse'),
                     value: 'double'
                 },
                 {
-                    label: __('Dotted'),
+                    label: __('Dotted', 'gutenverse'),
                     value: 'dotted'
                 },
                 {
-                    label: __('Dashed'),
+                    label: __('Dashed', 'gutenverse'),
                     value: 'dashed'
                 },
                 {
-                    label: __('Groove'),
+                    label: __('Groove', 'gutenverse'),
                     value: 'groove'
                 },
             ],

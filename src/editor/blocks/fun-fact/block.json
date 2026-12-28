@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/fun-fact",
+	"textdomain": "gutenverse",
 	"title": "Fun Fact",
 	"description": "Create an interesting fact about your website or something you achieved.",
 	"category": "gutenverse-element",

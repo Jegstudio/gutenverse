@@ -1,3 +1,4 @@
+import { escapeHTML } from '@wordpress/escape-html';
 import { __ } from '@wordpress/i18n';
 import { CheckboxControl, IconSVGControl, ImageControl, NumberControl, RangeControl, RepeaterControl, SelectControl, TextareaControl, TextControl } from 'gutenverse-core/controls';
 import { getDefaultImageLoadRepeater } from "../../../helper";
@@ -10,7 +11,7 @@ export const settingsPanel = (props) => {
         {
             id: 'featureList',
             component: RepeaterControl,
-            titleFormat: '<strong><%= value.title ? value.title : "Feature List" %></strong>',
+            titleFormat: value => '<strong>' + (value.title || escapeHTML(__('Feature List', 'gutenverse'))) + '</strong>',
             repeaterDefault: {
                 type: 'icon',
             },
@@ -37,7 +38,7 @@ export const settingsPanel = (props) => {
                     options: [
                         {
                             value: 'icon',
-                            label: 'Icon'
+                            label: __('Icon', 'gutenverse')
                         },
                         {
                             value: 'svg',
@@ -45,11 +46,11 @@ export const settingsPanel = (props) => {
                         },
                         {
                             value: 'image',
-                            label: 'Image'
+                            label: __('Image', 'gutenverse')
                         },
                         {
                             value: 'number',
-                            label: 'Number'
+                            label: __('Number', 'gutenverse')
                         },
                     ],
                 },
@@ -100,11 +101,11 @@ export const settingsPanel = (props) => {
             options: [
                 {
                     value: 'square',
-                    label: 'Square'
+                    label: __('Square', 'gutenverse')
                 },
                 {
                     value: 'rhombus',
-                    label: 'Rhombus'
+                    label: __('Rhombus', 'gutenverse')
                 },
             ],
         },
@@ -115,11 +116,11 @@ export const settingsPanel = (props) => {
             options: [
                 {
                     value: 'left',
-                    label: 'Left'
+                    label: __('Left', 'gutenverse')
                 },
                 {
                     value: 'right',
-                    label: 'Right'
+                    label: __('Right', 'gutenverse')
                 },
             ],
         },

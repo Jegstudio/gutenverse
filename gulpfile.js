@@ -131,9 +131,9 @@ gulp.task('copy-framework', function () {
 
 gulp.task('replace-text-domain', function () {
     return gulp
-        .src(['./release/gutenverse/lib/framework/**/*.js', './release/gutenverse/lib/framework/**/*.php'])
+        .src(['./release/gutenverse/lib/framework/**/*.js', './release/gutenverse/lib/framework/**/*.php', './release/gutenverse/lib/framework/**/block.json', './release/gutenverse/assets/js/**/*.js'], { base: './release/gutenverse' })
         .pipe(replace('--gctd--', 'gutenverse', { logs: { enabled: false } }))
-        .pipe(gulp.dest('./release/gutenverse/lib/framework/'));
+        .pipe(gulp.dest('./release/gutenverse/'));
 });
 
 gulp.task('release', gulp.series(

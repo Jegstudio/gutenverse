@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/portfolio-gallery",
+	"textdomain": "gutenverse",
 	"title": "Portfolio Gallery",
 	"description": "Showcase your portfolio in image tab gallery",
 	"category": "gutenverse-element",

@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/chart",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Chart",
 	"title": "Chart",
 	"description": "Create a Chart to showcase your site acheivement.",

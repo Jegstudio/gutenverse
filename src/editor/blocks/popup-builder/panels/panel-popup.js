@@ -17,7 +17,7 @@ export const popupPanel = (props) => {
         [{
             id: 'hideAfterClosed',
             label: __('Don\'t Repeat Pop-Up', 'gutenverse'),
-            description: __('Hide Pop-up After Shown Once '),
+            description: __('Hide Pop-up After Shown Once ', 'gutenverse'),
             component: CheckboxControl,
         },
         {
@@ -172,7 +172,7 @@ export const popupPanel = (props) => {
         },
         {
             id: 'openTrigger',
-            label: __('Open Trigger'),
+            label: __('Open Trigger', 'gutenverse'),
             component: SelectControl,
             options: [
                 {

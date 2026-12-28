@@ -1,3 +1,4 @@
+import { __ } from '@wordpress/i18n';
 import { Fragment } from '@wordpress/element';
 import { useSelect } from '@wordpress/data';
 import { store as coreStore } from '@wordpress/core-data';
@@ -253,7 +254,7 @@ const PostBlockContent = (props) => {
             {postData.length > 0 ? (
                 postData.map((post, index) => renderPost(post, index))
             ) : (
-                <div className="guten-empty-posts">No posts found</div>
+                <div className="guten-empty-posts">{__("No posts found", 'gutenverse')}</div>
             )}
         </div>
     );

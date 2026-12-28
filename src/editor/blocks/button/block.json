@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/button",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Button",
 	"title": "Button",
 	"description": "Add beautiful and interactive action button.",

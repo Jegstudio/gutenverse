@@ -1,10 +1,11 @@
+import { __ } from '@wordpress/i18n';
 const defImageLoad = {
     eager: {
-        label: 'Normal Load',
+        label: __('Normal Load', 'gutenverse'),
         value: 'eager',
     },
     lazy: {
-        label: 'Lazy Load',
+        label: __('Lazy Load', 'gutenverse'),
         value: 'lazy',
     }
 };

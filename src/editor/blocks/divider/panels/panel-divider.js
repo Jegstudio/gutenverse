@@ -11,99 +11,99 @@ export const dividerPanel = ({ elementId }) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Default'),
+                    label: __('Default', 'gutenverse'),
                     value: 'default'
                 },
                 {
-                    label: __('Double'),
+                    label: __('Double', 'gutenverse'),
                     value: 'double'
                 },
                 {
-                    label: __('Dotted'),
+                    label: __('Dotted', 'gutenverse'),
                     value: 'dotted'
                 },
                 {
-                    label: __('Dashed'),
+                    label: __('Dashed', 'gutenverse'),
                     value: 'dashed'
                 },
                 {
-                    label: __('Curly'),
+                    label: __('Curly', 'gutenverse'),
                     value: 'curly'
                 },
                 {
-                    label: __('Curved'),
+                    label: __('Curved', 'gutenverse'),
                     value: 'curved'
                 },
                 {
-                    label: __('Slashed'),
+                    label: __('Slashed', 'gutenverse'),
                     value: 'slashed'
                 },
                 {
-                    label: __('Squared'),
+                    label: __('Squared', 'gutenverse'),
                     value: 'squared'
                 },
                 {
-                    label: __('Wavy'),
+                    label: __('Wavy', 'gutenverse'),
                     value: 'wavy'
                 },
                 {
-                    label: __('Zigzag'),
+                    label: __('Zigzag', 'gutenverse'),
                     value: 'zigzag'
                 },
                 {
-                    label: __('Multiple'),
+                    label: __('Multiple', 'gutenverse'),
                     value: 'multiple'
                 },
                 {
-                    label: __('Arrows'),
+                    label: __('Arrows', 'gutenverse'),
                     value: 'arrows'
                 },
                 {
-                    label: __('Pluses'),
+                    label: __('Pluses', 'gutenverse'),
                     value: 'pluses'
                 },
                 {
-                    label: __('Rhombus'),
+                    label: __('Rhombus', 'gutenverse'),
                     value: 'rhombus'
                 },
                 {
-                    label: __('Parallelogram'),
+                    label: __('Parallelogram', 'gutenverse'),
                     value: 'parallelogram'
                 },
                 {
-                    label: __('Rectangles'),
+                    label: __('Rectangles', 'gutenverse'),
                     value: 'rectangles'
                 },
                 {
-                    label: __('Fir Trees'),
+                    label: __('Fir Trees', 'gutenverse'),
                     value: 'fir'
                 },
                 {
-                    label: __('Half Round'),
+                    label: __('Half Round', 'gutenverse'),
                     value: 'halfrounds'
                 },
                 {
-                    label: __('Leaves'),
+                    label: __('Leaves', 'gutenverse'),
                     value: 'leaves'
                 },
                 {
-                    label: __('Stripes'),
+                    label: __('Stripes', 'gutenverse'),
                     value: 'stripes'
                 },
                 {
-                    label: __('Squares'),
+                    label: __('Squares', 'gutenverse'),
                     value: 'squares'
                 },
                 {
-                    label: __('Trees'),
+                    label: __('Trees', 'gutenverse'),
                     value: 'trees'
                 },
                 {
-                    label: __('Tribal'),
+                    label: __('Tribal', 'gutenverse'),
                     value: 'tribal'
                 },
                 {
-                    label: __('X'),
+                    label: __('X', 'gutenverse'),
                     value: 'x'
                 },
             ]

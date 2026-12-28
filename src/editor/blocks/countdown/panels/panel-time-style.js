@@ -23,19 +23,19 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'days',
-                    label: 'Days'
+                    label: __('Days', 'gutenverse')
                 },
                 {
                     value: 'hours',
-                    label: 'Hours'
+                    label: __('Hours', 'gutenverse')
                 },
                 {
                     value: 'minutes',
-                    label: 'Minutes'
+                    label: __('Minutes', 'gutenverse')
                 },
                 {
                     value: 'seconds',
-                    label: 'Seconds'
+                    label: __('Seconds', 'gutenverse')
                 }
             ],
             onChange: ({ __tabTime }) => setSwitcher({ ...switcher, tabTime: __tabTime })
@@ -309,11 +309,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __oneForAllBackgroundTab }) => setSwitcher({ ...switcher, oneForAllBackgroundTab: __oneForAllBackgroundTab })
@@ -355,11 +355,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __daysBackgroundTab }) => setSwitcher({ ...switcher, daysBackgroundTab: __daysBackgroundTab })
@@ -401,11 +401,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __hoursBackgroundTab }) => setSwitcher({ ...switcher, hoursBackgroundTab: __hoursBackgroundTab })
@@ -447,11 +447,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __minutesBackgroundTab }) => setSwitcher({ ...switcher, minutesBackgroundTab: __minutesBackgroundTab })
@@ -493,11 +493,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __secondsBackgroundTab }) => setSwitcher({ ...switcher, secondsBackgroundTab: __secondsBackgroundTab })
@@ -544,11 +544,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __oneForAllBorderTab }) => setSwitcher({ ...switcher, oneForAllBorderTab: __oneForAllBorderTab })
@@ -588,11 +588,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __daysBorderTab }) => setSwitcher({ ...switcher, daysBorderTab: __daysBorderTab })
@@ -632,11 +632,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __hoursBorderTab }) => setSwitcher({ ...switcher, hoursBorderTab: __hoursBorderTab })
@@ -676,11 +676,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __minutesBorderTab }) => setSwitcher({ ...switcher, minutesBorderTab: __minutesBorderTab })
@@ -720,11 +720,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __secondsBorderTab }) => setSwitcher({ ...switcher, secondsBorderTab: __secondsBorderTab })
@@ -769,11 +769,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __oneForAllBoxShadowTab }) => setSwitcher({ ...switcher, oneForAllBoxShadowTab: __oneForAllBoxShadowTab })
@@ -823,11 +823,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __daysBoxShadowTab }) => setSwitcher({ ...switcher, daysBoxShadowTab: __daysBoxShadowTab })
@@ -877,11 +877,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __hoursBoxShadowTab }) => setSwitcher({ ...switcher, hoursBoxShadowTab: __hoursBoxShadowTab })
@@ -931,11 +931,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __minutesBoxShadowTab }) => setSwitcher({ ...switcher, minutesBoxShadowTab: __minutesBoxShadowTab })
@@ -985,11 +985,11 @@ export const timeStylePanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
             ],
             onChange: ({ __secondsBoxShadowTab }) => setSwitcher({ ...switcher, secondsBoxShadowTab: __secondsBoxShadowTab })

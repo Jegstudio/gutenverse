@@ -88,23 +88,23 @@ export const dataPanel = (props) => {
             options: [
                 {
                     value: 'auto',
-                    label: 'Original'
+                    label: __('Original', 'gutenverse')
                 },
                 {
                     value: '1',
-                    label: 'Square (1:1)'
+                    label: __('Square (1:1)', 'gutenverse')
                 },
                 {
                     value: '4/3',
-                    label: 'Landscape (4:3)'
+                    label: __('Landscape (4:3)', 'gutenverse')
                 },
                 {
                     value: '3/4',
-                    label: 'Potrait (3:4)'
+                    label: __('Potrait (3:4)', 'gutenverse')
                 },
                 {
                     value: 'custom',
-                    label: 'Custom'
+                    label: __('Custom', 'gutenverse')
                 },
             ],
         },

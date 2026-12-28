@@ -9,6 +9,7 @@
  * Author URI: https://jegtheme.com/?utm_source=wp-plugins&utm_campaign=plugin-uri&utm_medium=wp-dash
  * License: GPLv3
  * Text Domain: gutenverse
+ * Domain Path: /languages
  *
  * @package gutenverse
  */

@@ -202,15 +202,15 @@ export const arrowPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 },
                 {
                     value: 'disabled',
-                    label: 'Disabled'
+                    label: __('Disabled', 'gutenverse')
                 }
             ],
             onChange: ({ __arrowHover }) => setSwitcher({ ...switcher, arrowHover: __arrowHover })

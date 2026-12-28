@@ -21,15 +21,15 @@ export const categoryPanel = (props) => {
             allowDeviceControl: true,
             options: [
                 {
-                    label: 'Top',
+                    label: __('Top', 'gutenverse'),
                     value: 'baseline'
                 },
                 {
-                    label: 'Middle',
+                    label: __('Middle', 'gutenverse'),
                     value: 'center'
                 },
                 {
-                    label: 'Bottom',
+                    label: __('Bottom', 'gutenverse'),
                     value: 'end'
                 },
             ],
@@ -63,11 +63,11 @@ export const categoryPanel = (props) => {
             component: SwitchControl,
             options: [
                 {
-                    label: 'Color',
+                    label: __('Color', 'gutenverse'),
                     value: 'color'
                 },
                 {
-                    label: 'Gradient',
+                    label: __('Gradient', 'gutenverse'),
                     value: 'gradient'
                 },
             ],

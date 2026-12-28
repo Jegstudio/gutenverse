@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/archive-title",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Archive_Title",
 	"title": "Archive Title",
 	"description": "Show the title of an archive.",

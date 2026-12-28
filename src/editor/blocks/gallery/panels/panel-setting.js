@@ -10,15 +10,15 @@ export const settingPanel = ({ elementId, grid }) => {
             options: [
                 {
                     value: 'item',
-                    label: __('On Item Click')
+                    label: __('On Item Click', 'gutenverse')
                 },
                 {
                     value: 'button',
-                    label: __('On Button Click')
+                    label: __('On Button Click', 'gutenverse')
                 },
                 {
                     value: 'disable',
-                    label: __('Disable Zoom')
+                    label: __('Disable Zoom', 'gutenverse')
                 },
             ]
         },
@@ -75,11 +75,11 @@ export const settingPanel = ({ elementId, grid }) => {
             options: [
                 {
                     value: 'grid',
-                    label: __('Grid')
+                    label: __('Grid', 'gutenverse')
                 },
                 {
                     value: 'masonry',
-                    label: __('Masonry')
+                    label: __('Masonry', 'gutenverse')
                 },
             ]
         },
@@ -121,11 +121,11 @@ export const settingPanel = ({ elementId, grid }) => {
             options: [
                 {
                     value: 'overlay',
-                    label: __('Overlay')
+                    label: __('Overlay', 'gutenverse')
                 },
                 {
                     value: 'card',
-                    label: __('Card')
+                    label: __('Card', 'gutenverse')
                 },
             ]
         },
@@ -135,31 +135,31 @@ export const settingPanel = ({ elementId, grid }) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('H1'),
+                    label: __('H1', 'gutenverse'),
                     value: 'h1'
                 },
                 {
-                    label: __('H2'),
+                    label: __('H2', 'gutenverse'),
                     value: 'h2'
                 },
                 {
-                    label: __('H3'),
+                    label: __('H3', 'gutenverse'),
                     value: 'h3'
                 },
                 {
-                    label: __('H4'),
+                    label: __('H4', 'gutenverse'),
                     value: 'h4'
                 },
                 {
-                    label: __('H5'),
+                    label: __('H5', 'gutenverse'),
                     value: 'h5'
                 },
                 {
-                    label: __('H6'),
+                    label: __('H6', 'gutenverse'),
                     value: 'h6'
                 },
                 {
-                    label: __('SPAN'),
+                    label: __('SPAN', 'gutenverse'),
                     value: 'span'
                 },
             ],
@@ -171,19 +171,19 @@ export const settingPanel = ({ elementId, grid }) => {
             options: [
                 {
                     value: 'none',
-                    label: __('None')
+                    label: __('None', 'gutenverse')
                 },
                 {
                     value: 'slide-up',
-                    label: __('Slide In Up')
+                    label: __('Slide In Up', 'gutenverse')
                 },
                 {
                     value: 'fade-in',
-                    label: __('Fade In')
+                    label: __('Fade In', 'gutenverse')
                 },
                 {
                     value: 'zoom-in',
-                    label: __('Zoom In')
+                    label: __('Zoom In', 'gutenverse')
                 },
             ]
         },

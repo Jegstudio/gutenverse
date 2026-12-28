@@ -19,19 +19,19 @@ export const settingPanelDeprecated = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('None'),
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: __('Home URL'),
+                    label: __('Home URL', 'gutenverse'),
                     value: 'home'
                 },
                 {
-                    label: __('Post URL'),
+                    label: __('Post URL', 'gutenverse'),
                     value: 'post'
                 },
                 {
-                    label: __('Custom URL'),
+                    label: __('Custom URL', 'gutenverse'),
                     value: 'custom'
                 }
             ],

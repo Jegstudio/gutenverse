@@ -98,7 +98,7 @@ const ButtonBlock = compose(
     useDynamicScript(elementRef);
 
     useDynamicScript(elementRef);
-    const placeholder = showIcon ? '' : __('Button Text...');
+    const placeholder = showIcon ? '' : __('Button Text...', 'gutenverse');
     const animationClass = useAnimationEditor(attributes);
     const displayClass = useDisplayEditor(attributes);
     const [allowLink, setAllowLink] = useState(true);

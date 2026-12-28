@@ -8,13 +8,13 @@ export const panelWrapper = () => {
             id: 'childNotice',
             component: AlertControl,
             children: <>
-                <span>{__('If you include a button within this block, the body link feature will be disabled. This is because you cannot have a link inside another link.')}</span>
+                <span>{__('If you include a button within this block, the body link feature will be disabled. This is because you cannot have a link inside another link.', 'gutenverse')}</span>
             </>
         },
         {
             id: 'includeButton',
             label: __('Enable button', 'gutenverse'),
-            description: __('Add button on the image body, the body link feature will be disabled.'),
+            description: __('Add button on the image body, the body link feature will be disabled.', 'gutenverse'),
             component: CheckboxControl
         },
         {
@@ -24,19 +24,19 @@ export const panelWrapper = () => {
             allowDeviceControl: true,
             options: [
                 {
-                    label: 'Top',
+                    label: __('Top', 'gutenverse'),
                     value: 'column'
                 },
                 {
-                    label: 'Bottom',
+                    label: __('Bottom', 'gutenverse'),
                     value: 'column-reverse'
                 },
                 {
-                    label: 'Left',
+                    label: __('Left', 'gutenverse'),
                     value: 'row'
                 },
                 {
-                    label: 'Right',
+                    label: __('Right', 'gutenverse'),
                     value: 'row-reverse'
                 },
             ],

@@ -76,10 +76,10 @@ const PostExcerptBlock = compose(
         if (!postType || !postId) {
             return <>
                 <p>
-                    {__('This is the Post Excerpt block, it will display the excerpt from single posts.')}
+                    {__('This is the Post Excerpt block, it will display the excerpt from single posts.', 'gutenverse')}
                 </p>
                 <p>
-                    {__('If there are any Custom Post Types with support for excerpts, the Post Excerpt block can display the excerpts of those entries as well.')}
+                    {__('If there are any Custom Post Types with support for excerpts, the Post Excerpt block can display the excerpts of those entries as well.', 'gutenverse')}
                 </p>
             </>;
         }
@@ -88,14 +88,14 @@ const PostExcerptBlock = compose(
             return <>
                 <div>
                     {__(
-                        'There is no excerpt because this is a protected post.'
+                        'There is no excerpt because this is a protected post.', 'gutenverse'
                     )}
                 </div>
             </>;
         }
 
         return <HtmlTag className={excerptClassName}>
-            {strippedRenderedExcerpt || __('No post excerpt found')}
+            {strippedRenderedExcerpt || __('No post excerpt found', 'gutenverse')}
             {showReadmore && <a href="#link-disabled-in-editor" onClick={e => e.preventDefault()}>{readmoreText}</a>}
         </HtmlTag>;
     };

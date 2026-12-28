@@ -23,15 +23,15 @@ export const teamPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: 'None',
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: 'Alt from Image',
+                    label: __('Alt from Image', 'gutenverse'),
                     value: 'original'
                 },
                 {
-                    label: 'Custom Alt',
+                    label: __('Custom Alt', 'gutenverse'),
                     value: 'custom'
                 },
             ]
@@ -87,11 +87,11 @@ export const teamPanel = (props) => {
                 },
                 {
                     value: 'div',
-                    label: 'Div'
+                    label: __('Div', 'gutenverse')
                 },
                 {
                     value: 'span',
-                    label: 'Span'
+                    label: __('Span', 'gutenverse')
                 },
                 {
                     value: 'p',
@@ -106,19 +106,19 @@ export const teamPanel = (props) => {
             options: [
                 {
                     value: 'default',
-                    label: 'Default'
+                    label: __('Default', 'gutenverse')
                 },
                 {
                     value: 'overlay',
-                    label: 'Overlay Profile'
+                    label: __('Overlay Profile', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Social Hover'
+                    label: __('Social Hover', 'gutenverse')
                 },
                 {
                     value: 'titleSocialHorizontal',
-                    label: 'Title & Social Horizontal'
+                    label: __('Title & Social Horizontal', 'gutenverse')
                 },
             ],
         },
@@ -130,11 +130,11 @@ export const teamPanel = (props) => {
             options: [
                 {
                     value: 'default',
-                    label: 'Default'
+                    label: __('Default', 'gutenverse')
                 },
                 {
                     value: 'scale',
-                    label: 'Scale'
+                    label: __('Scale', 'gutenverse')
                 },
             ],
         },
@@ -146,17 +146,17 @@ export const teamPanel = (props) => {
             options: [
                 {
                     value: 'center',
-                    label: 'Center'
+                    label: __('Center', 'gutenverse')
                 },
                 {
                     value: 'bottom',
-                    label: 'Bottom'
+                    label: __('Bottom', 'gutenverse')
                 }
             ],
         },
         {
             id: 'overlayProfilePosition',
-            label: __('Overlay Content Position', '--gctd--'),
+            label: __('Overlay Content Position', 'gutenverse'),
             show: profileType === 'overlay',
             component: SizeControl,
             allowDeviceControl: true,
@@ -235,11 +235,11 @@ export const teamPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __titleSocial }) => setSwitcher({ ...switcher, titleSocial: __titleSocial })
@@ -252,7 +252,7 @@ export const teamPanel = (props) => {
         },
         {
             id: 'titleHorizontal',
-            label: __('Title Horizontal Orientation', '--gctd--'),
+            label: __('Title Horizontal Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'normal' || !switcher.titleSocial),
             component: SizeControl,
             allowDeviceControl: true,
@@ -296,7 +296,7 @@ export const teamPanel = (props) => {
         },
         {
             id: 'titleVertical',
-            label: __('Title Vertical Orientation', '--gctd--'),
+            label: __('Title Vertical Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'normal' || !switcher.titleSocial),
             component: SizeControl,
             allowDeviceControl: true,
@@ -364,7 +364,7 @@ export const teamPanel = (props) => {
         },
         {
             id: 'titleHorizontalHover',
-            label: __('Title Horizontal Orientation', '--gctd--'),
+            label: __('Title Horizontal Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'hover'),
             component: SizeControl,
             allowDeviceControl: true,
@@ -409,7 +409,7 @@ export const teamPanel = (props) => {
 
         {
             id: 'titleVerticalHover',
-            label: __('Title Vertical Orientation', '--gctd--'),
+            label: __('Title Vertical Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'hover'),
             component: SizeControl,
             allowDeviceControl: true,
@@ -483,7 +483,7 @@ export const teamPanel = (props) => {
         },
         {
             id: 'jobHorizontal',
-            label: __('Job Horizontal Orientation', '--gctd--'),
+            label: __('Job Horizontal Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'normal' || !switcher.titleSocial),
             component: SizeControl,
             allowDeviceControl: true,
@@ -528,7 +528,7 @@ export const teamPanel = (props) => {
 
         {
             id: 'jobVertical',
-            label: __('Job Vertical Orientation', '--gctd--'),
+            label: __('Job Vertical Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'normal' || !switcher.titleSocial),
             component: SizeControl,
             allowDeviceControl: true,
@@ -597,7 +597,7 @@ export const teamPanel = (props) => {
         },
         {
             id: 'jobHorizontalHover',
-            label: __('Job Horizontal Orientation', '--gctd--'),
+            label: __('Job Horizontal Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'hover'),
             component: SizeControl,
             allowDeviceControl: true,
@@ -642,7 +642,7 @@ export const teamPanel = (props) => {
 
         {
             id: 'jobVerticalHover',
-            label: __('Job Vertical Orientation', '--gctd--'),
+            label: __('Job Vertical Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'hover'),
             component: SizeControl,
             allowDeviceControl: true,
@@ -717,7 +717,7 @@ export const teamPanel = (props) => {
         },
         {
             id: 'descHorizontal',
-            label: __('Description Horizontal Orientation', '--gctd--'),
+            label: __('Description Horizontal Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'normal' || !switcher.titleSocial),
             component: SizeControl,
             allowDeviceControl: true,
@@ -761,7 +761,7 @@ export const teamPanel = (props) => {
         },
         {
             id: 'descVertical',
-            label: __('Description Vertical Orientation', '--gctd--'),
+            label: __('Description Vertical Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'normal' || !switcher.titleSocial),
             component: SizeControl,
             allowDeviceControl: true,
@@ -829,7 +829,7 @@ export const teamPanel = (props) => {
         },
         {
             id: 'descHorizontalHover',
-            label: __('Description Horizontal Orientation', '--gctd--'),
+            label: __('Description Horizontal Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'hover'),
             component: SizeControl,
             allowDeviceControl: true,
@@ -874,7 +874,7 @@ export const teamPanel = (props) => {
 
         {
             id: 'descVerticalHover',
-            label: __('Description Vertical Orientation', '--gctd--'),
+            label: __('Description Vertical Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'hover'),
             component: SizeControl,
             allowDeviceControl: true,
@@ -950,7 +950,7 @@ export const teamPanel = (props) => {
 
         {
             id: 'socialHorizontal',
-            label: __('Social Icons Horizontal Orientation', '--gctd--'),
+            label: __('Social Icons Horizontal Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'normal' || !switcher.titleSocial),
             component: SizeControl,
             allowDeviceControl: true,
@@ -995,7 +995,7 @@ export const teamPanel = (props) => {
 
         {
             id: 'socialVertical',
-            label: __('Social Icons Vertical Orientation', '--gctd--'),
+            label: __('Social Icons Vertical Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'normal' || !switcher.titleSocial),
             component: SizeControl,
             allowDeviceControl: true,
@@ -1063,7 +1063,7 @@ export const teamPanel = (props) => {
         },
         {
             id: 'socialHorizontalHover',
-            label: __('Social Icons Horizontal Orientation', '--gctd--'),
+            label: __('Social Icons Horizontal Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'hover'),
             component: SizeControl,
             allowDeviceControl: true,
@@ -1108,7 +1108,7 @@ export const teamPanel = (props) => {
 
         {
             id: 'socialVerticalHover',
-            label: __('Social Icons Vertical Orientation', '--gctd--'),
+            label: __('Social Icons Vertical Orientation', 'gutenverse'),
             show: profileType === 'titleSocialHorizontal' && (switcher.titleSocial === 'hover'),
             component: SizeControl,
             allowDeviceControl: true,
@@ -1242,11 +1242,11 @@ export const teamPanel = (props) => {
             options: [
                 {
                     value: 'left',
-                    label: 'From Left'
+                    label: __('From Left', 'gutenverse')
                 },
                 {
                     value: 'right',
-                    label: 'From Right'
+                    label: __('From Right', 'gutenverse')
                 },
             ]
         },

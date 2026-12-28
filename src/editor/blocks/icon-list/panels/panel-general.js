@@ -276,7 +276,7 @@ export const panelGeneral = (props) => {
         },
         {
             id: 'verticalAlign',
-            label: __('Vertical Align'),
+            label: __('Vertical Align', 'gutenverse'),
             component: SelectControl,
             options: [
                 {

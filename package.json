@@ -5,11 +5,12 @@
 	"main": "index.js",
 	"scripts": {
 		"release:wporg": "node .config/release-wporg.js",
+		"i18n:check": "node scripts/verify-i18n.cjs ./release/gutenverse gutenverse",
 		"start": "pnpm --filter gutenverse-core start & pnpm start:js & pnpm start:css",
 		"dev": "pnpm --filter gutenverse-core dev && pnpm start:dev && pnpm build:css",
 		"build": "pnpm --filter gutenverse-core build && pnpm build:js && pnpm build:css",
-		"development": "gulp clean && pnpm --filter gutenverse-core development && pnpm dev && gulp release && pnpm pot && gulp zip",
-		"production": "gulp clean && pnpm --filter gutenverse-core production && pnpm build && gulp release && pnpm pot && gulp zip",
+		"development": "gulp clean && pnpm --filter gutenverse-core development && pnpm dev && gulp release && pnpm pot && pnpm i18n:check && gulp zip",
+		"production": "gulp clean && pnpm --filter gutenverse-core production && pnpm build && gulp release && pnpm pot && pnpm i18n:check && gulp zip",
 		"start:js": "cross-env NODE_ENV=development webpack --config .config/webpack.config.dev.js --watch",
 		"start:dev": "cross-env NODE_ENV=development webpack --config .config/webpack.config.dev.js",
 		"build:js": "cross-env NODE_ENV=production webpack --config .config/webpack.config.prod.js",
@@ -21,7 +22,7 @@
 		"composer:config": "pnpm --filter gutenverse-core composer:config",
 		"create": "node ./scripts/create-block.js",
 		"new": "node ./scripts/new-block.js",
-		"pot": "wp i18n make-pot ./release/gutenverse ./release/gutenverse/languages/gutenverse.pot --domain=gutenverse",
+		"pot": "wp --exec='ini_set(\"memory_limit\", \"1024M\");' i18n make-pot ./release/gutenverse ./release/gutenverse/languages/gutenverse.pot --domain=gutenverse",
 		"jsonpot": "wp i18n make-json ./release/gutenverse/languages/",
 		"clean:package": "rm -rf node_modules package-lock.json pnpm-lock.yaml gutenverse-core/node_modules gutenverse-core/package-lock.json gutenverse-core/pnpm-lock.yaml "
 	},

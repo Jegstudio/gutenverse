@@ -134,7 +134,7 @@ const WizardContainer = ({ setStage }) => {
                             <strong>{__('Gutenverse', 'gutenverse')} </strong>{__('Form', 'gutenverse')}
                         </>;
                     }}
-                    subtitle={__('Flexible, Design-Friendly and Advanced Contact Form builder plugin for WordPress new Editor')}
+                    subtitle={__('Flexible, Design-Friendly and Advanced Contact Form builder plugin for WordPress new Editor', 'gutenverse')}
                     icon={<IconPluginFormSVG />}
                     part={'form'}
                     selected={selected.form}
@@ -147,7 +147,7 @@ const WizardContainer = ({ setStage }) => {
                             {__('Gutenicon & Fontawesome', 'gutenverse')}
                         </>;
                     }}
-                    subtitle={__('Download Gutenverse fonticon into your server')}
+                    subtitle={__('Download Gutenverse fonticon into your server', 'gutenverse')}
                     icon={<IconPluginFontSVG />}
                     part={'icon'}
                     selected={selected.icon}
@@ -171,8 +171,8 @@ const WizardContainer = ({ setStage }) => {
                     </div>
                 </div>
                 {'choose' === flag && <div className="wizard-button">
-                    <div className="button secondary" onClick={() => setStage('later')}>{__('Install Later')}</div>
-                    <div className="button active" onClick={() => doUpgrade(0)}>{__('Install & Activate')}</div>
+                    <div className="button secondary" onClick={() => setStage('later')}>{__('Install Later', 'gutenverse')}</div>
+                    <div className="button active" onClick={() => doUpgrade(0)}>{__('Install & Activate', 'gutenverse')}</div>
                 </div>}
             </div>
         </div>

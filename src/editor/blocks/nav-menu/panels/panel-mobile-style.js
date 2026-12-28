@@ -77,23 +77,23 @@ export const mobileMenuStyle = (props) => {
             allowDeviceControl: true,
             options: [
                 {
-                    label: __('Cover'),
+                    label: __('Cover', 'gutenverse'),
                     value: 'cover'
                 },
                 {
-                    label: __('Contain'),
+                    label: __('Contain', 'gutenverse'),
                     value: 'contain'
                 },
                 {
-                    label: __('Fill'),
+                    label: __('Fill', 'gutenverse'),
                     value: 'fill'
                 },
                 {
-                    label: __('Scale Down'),
+                    label: __('Scale Down', 'gutenverse'),
                     value: 'scale-down'
                 },
                 {
-                    label: __('None'),
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
             ],
@@ -151,22 +151,22 @@ export const mobileMenuStyle = (props) => {
             component: SVGRadioControl,
             options: [
                 {
-                    tooltips: __('Start', '--gctd--'),
+                    tooltips: __('Start', 'gutenverse'),
                     value: 'flex-start',
                     svg: <IconAlignItemsStart />
                 },
                 {
-                    tooltips: __('Center', '--gctd--'),
+                    tooltips: __('Center', 'gutenverse'),
                     value: 'center',
                     svg: <IconAlignItemsCenter />
                 },
                 {
-                    tooltips: __('End', '--gctd--'),
+                    tooltips: __('End', 'gutenverse'),
                     value: 'flex-end',
                     svg: <IconAlignItemsEnd />
                 },
                 {
-                    tooltips: __('Stretch', '--gctd--'),
+                    tooltips: __('Stretch', 'gutenverse'),
                     value: 'space-around',
                     svg: <IconAlignItemsStretch />
                 },

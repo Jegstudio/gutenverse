@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/text-paragraph",
+	"textdomain": "gutenverse",
 	"title": "Text Paragraph",
 	"description": "Paragraph Block Gutenverse ",
 	"category": "gutenverse-element",

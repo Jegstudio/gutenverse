@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/post-title",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Post_Title",
 	"title": "Post Title",
 	"description": "Show the title of a single post.",

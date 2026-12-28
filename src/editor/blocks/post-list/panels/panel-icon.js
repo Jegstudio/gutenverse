@@ -12,7 +12,7 @@ export const iconPanel = (props) => {
             id: 'icon-notice',
             component: AlertControl,
             children: <>
-                <span>{__('This Panel Option Only Show If You Turn On "Show Icon" Option')}</span>
+                <span>{__('This Panel Option Only Show If You Turn On "Show Icon" Option', 'gutenverse')}</span>
             </>
         },
         {

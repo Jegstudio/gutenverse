@@ -34,15 +34,15 @@ export const panelImage = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: 'None',
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: 'Alt from Image',
+                    label: __('Alt from Image', 'gutenverse'),
                     value: 'original'
                 },
                 {
-                    label: 'Custom Alt',
+                    label: __('Custom Alt', 'gutenverse'),
                     value: 'custom'
                 },
             ]
@@ -64,11 +64,11 @@ export const panelImage = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Default'),
+                    label: __('Default', 'gutenverse'),
                     value: 'default'
                 },
                 {
-                    label: __('Floating'),
+                    label: __('Floating', 'gutenverse'),
                     value: 'floating'
                 },
             ],

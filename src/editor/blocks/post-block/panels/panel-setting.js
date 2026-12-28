@@ -90,11 +90,11 @@ export const settingPanel = ({ postType, inheritQuery }) => {
             show: showPostFilters,
             options: [
                 {
-                    label: __('Page'),
+                    label: __('Page', 'gutenverse'),
                     value: 'page'
                 },
                 {
-                    label: __('Post'),
+                    label: __('Post', 'gutenverse'),
                     value: 'post'
                 },
             ]
@@ -132,7 +132,7 @@ export const settingPanel = ({ postType, inheritQuery }) => {
         {
             id: 'excludeCurrentPost',
             label: __('Exclude Current Post', 'gutenverse'),
-            description: __('Exclude current post. Use this for single post template. Only show on frontend.'),
+            description: __('Exclude current post. Use this for single post template. Only show on frontend.', 'gutenverse'),
             component: CheckboxControl,
             show: showPostFilters,
         },

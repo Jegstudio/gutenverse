@@ -35,19 +35,19 @@ export const contentPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('None'),
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: __('Percentage'),
+                    label: __('Percentage', 'gutenverse'),
                     value: 'percentage'
                 },
                 {
-                    label: __('Icon'),
+                    label: __('Icon', 'gutenverse'),
                     value: 'icon'
                 },
                 {
-                    label: __('Number'),
+                    label: __('Number', 'gutenverse'),
                     value: 'number'
                 },
             ],
@@ -147,31 +147,31 @@ export const contentPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('H1'),
+                    label: __('H1', 'gutenverse'),
                     value: 'h1'
                 },
                 {
-                    label: __('H2'),
+                    label: __('H2', 'gutenverse'),
                     value: 'h2'
                 },
                 {
-                    label: __('H3'),
+                    label: __('H3', 'gutenverse'),
                     value: 'h3'
                 },
                 {
-                    label: __('H4'),
+                    label: __('H4', 'gutenverse'),
                     value: 'h4'
                 },
                 {
-                    label: __('H5'),
+                    label: __('H5', 'gutenverse'),
                     value: 'h5'
                 },
                 {
-                    label: __('H6'),
+                    label: __('H6', 'gutenverse'),
                     value: 'h6'
                 },
                 {
-                    label: __('SPAN'),
+                    label: __('SPAN', 'gutenverse'),
                     value: 'span'
                 },
             ],
@@ -184,19 +184,19 @@ export const contentPanel = (props) => {
             allowDeviceControl: true,
             options: [
                 {
-                    label: __('Static'),
+                    label: __('Static', 'gutenverse'),
                     value: 'column-reverse'
                 },
                 {
-                    label: __('Flip card'),
+                    label: __('Flip card', 'gutenverse'),
                     value: 'flipCard'
                 },
                 {
-                    label: __('Float Left'),
+                    label: __('Float Left', 'gutenverse'),
                     value: 'row'
                 },
                 {
-                    label: __('Float Right'),
+                    label: __('Float Right', 'gutenverse'),
                     value: 'row-reverse'
                 },
             ],
@@ -209,27 +209,27 @@ export const contentPanel = (props) => {
             allowDeviceControl: false,
             options: [
                 {
-                    label: __('Title - Number - Description'),
+                    label: __('Title - Number - Description', 'gutenverse'),
                     value: '1,2,3'
                 },
                 {
-                    label: __('Title - Description - Number'),
+                    label: __('Title - Description - Number', 'gutenverse'),
                     value: '1,3,2'
                 },
                 {
-                    label: __('Number - Title - Description'),
+                    label: __('Number - Title - Description', 'gutenverse'),
                     value: '2,1,3'
                 },
                 {
-                    label: __('Number - Description - Title'),
+                    label: __('Number - Description - Title', 'gutenverse'),
                     value: '3,1,2'
                 },
                 {
-                    label: __('Description - Title - Number'),
+                    label: __('Description - Title - Number', 'gutenverse'),
                     value: '2,3,1'
                 },
                 {
-                    label: __('Description - Number - Title'),
+                    label: __('Description - Number - Title', 'gutenverse'),
                     value: '3,2,1'
                 },
             ],

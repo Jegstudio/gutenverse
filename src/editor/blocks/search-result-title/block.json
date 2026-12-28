@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/search-result-title",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Search_Result_Title",
 	"title": "Search Result Title",
 	"description": "Show the search result title.",

@@ -26,23 +26,23 @@ export const panelOverlay = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: 'Left',
+                    label: __('Left', 'gutenverse'),
                     value: 'left'
                 },
                 {
-                    label: 'Right',
+                    label: __('Right', 'gutenverse'),
                     value: 'right'
                 },
                 {
-                    label: 'Top',
+                    label: __('Top', 'gutenverse'),
                     value: 'top'
                 },
                 {
-                    label: 'Bottom',
+                    label: __('Bottom', 'gutenverse'),
                     value: 'bottom'
                 },
                 {
-                    label: 'Arise',
+                    label: __('Arise', 'gutenverse'),
                     value: 'arise'
                 },
             ]

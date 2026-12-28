@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/search",
+	"textdomain": "gutenverse",
 	"title": "Search",
 	"description": "Gutenverse Search",
 	"category": "gutenverse-element",

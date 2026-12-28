@@ -6,7 +6,7 @@ export const settingPanelDeprecated = () => {
         {
             id: 'postId',
             label: __('Post ID', 'gutenverse'),
-            description: __('This element uses the currently active theme comments design and layout to display the comment form and comments.') + __('Keep this empty to fetch post data from default loop.', 'gutenverse'),
+            description: __('This element uses the currently active theme comments design and layout to display the comment form and comments.', 'gutenverse') + __('Keep this empty to fetch post data from default loop.', 'gutenverse'),
             component: TextControl,
         },
         {

@@ -30,19 +30,19 @@ export const contentPanel = (props) => {
     const searchOrder = input => new Promise(resolve => {
         const options = [
             {
-                label: __('Title'),
+                label: __('Title', 'gutenverse'),
                 value: 'title'
             },
             {
-                label: __('Meta'),
+                label: __('Meta', 'gutenverse'),
                 value: 'meta'
             },
             {
-                label: __('Excerpt'),
+                label: __('Excerpt', 'gutenverse'),
                 value: 'excerpt'
             },
             {
-                label: __('Read More'),
+                label: __('Read More', 'gutenverse'),
                 value: 'read'
             },
         ];
@@ -119,15 +119,15 @@ export const contentPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Tablet'),
+                    label: __('Tablet', 'gutenverse'),
                     value: 'tablet'
                 },
                 {
-                    label: __('Mobile'),
+                    label: __('Mobile', 'gutenverse'),
                     value: 'mobile'
                 },
                 {
-                    label: __('No Responsive'),
+                    label: __('No Responsive', 'gutenverse'),
                     value: 'no-responsive'
                 },
             ],
@@ -138,31 +138,31 @@ export const contentPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('H1'),
+                    label: __('H1', 'gutenverse'),
                     value: 'h1'
                 },
                 {
-                    label: __('H2'),
+                    label: __('H2', 'gutenverse'),
                     value: 'h2'
                 },
                 {
-                    label: __('H3'),
+                    label: __('H3', 'gutenverse'),
                     value: 'h3'
                 },
                 {
-                    label: __('H4'),
+                    label: __('H4', 'gutenverse'),
                     value: 'h4'
                 },
                 {
-                    label: __('H5'),
+                    label: __('H5', 'gutenverse'),
                     value: 'h5'
                 },
                 {
-                    label: __('H6'),
+                    label: __('H6', 'gutenverse'),
                     value: 'h6'
                 },
                 {
-                    label: __('P'),
+                    label: __('P', 'gutenverse'),
                     value: 'p'
                 },
             ],
@@ -232,11 +232,11 @@ export const contentPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Before'),
+                    label: __('Before', 'gutenverse'),
                     value: 'before'
                 },
                 {
-                    label: __('After'),
+                    label: __('After', 'gutenverse'),
                     value: 'after'
                 }
             ]
@@ -262,11 +262,11 @@ export const contentPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Before'),
+                    label: __('Before', 'gutenverse'),
                     value: 'before'
                 },
                 {
-                    label: __('After'),
+                    label: __('After', 'gutenverse'),
                     value: 'after'
                 }
             ]
@@ -299,11 +299,11 @@ export const contentPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Before'),
+                    label: __('Before', 'gutenverse'),
                     value: 'before'
                 },
                 {
-                    label: __('After'),
+                    label: __('After', 'gutenverse'),
                     value: 'after'
                 }
             ]
@@ -371,11 +371,11 @@ export const contentPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Before'),
+                    label: __('Before', 'gutenverse'),
                     value: 'before'
                 },
                 {
-                    label: __('After'),
+                    label: __('After', 'gutenverse'),
                     value: 'after'
                 }
             ]

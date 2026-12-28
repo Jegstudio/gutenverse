@@ -18,11 +18,11 @@ export const videoPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: 'Media Files',
+                    label: __('Media Files', 'gutenverse'),
                     value: 'upload'
                 },
                 {
-                    label: 'External Link',
+                    label: __('External Link', 'gutenverse'),
                     value: 'externalLink'
                 },
             ],
@@ -142,15 +142,15 @@ export const videoPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: 'None',
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: 'Original (Media File)',
+                    label: __('Original (Media File)', 'gutenverse'),
                     value: 'original'
                 },
                 {
-                    label: 'Custom',
+                    label: __('Custom', 'gutenverse'),
                     value: 'custom'
                 },
             ],

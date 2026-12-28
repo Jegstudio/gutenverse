@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/accordions",
+	"textdomain": "gutenverse",
 	"title": "Accordions",
 	"description": "A vertically stacked list of expandable/collapsable item.",
 	"category": "gutenverse-element",

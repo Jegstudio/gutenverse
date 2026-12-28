@@ -56,7 +56,7 @@ export const layoutPanel = () => {
         },
         {
             id: 'zIndex',
-            label: __('Z Index', '--gctd--'),
+            label: __('Z Index', 'gutenverse'),
             component: NumberControl,
             allowDeviceControl: true,
             min: 1,

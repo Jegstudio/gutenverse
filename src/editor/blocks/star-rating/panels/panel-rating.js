@@ -44,27 +44,27 @@ export const panelRating = () => {
             component: SelectControl,
             options: [
                 {
-                    label: 'Default',
+                    label: __('Default', 'gutenverse'),
                     value: 'default'
                 },
                 {
-                    label: 'Default Fill',
+                    label: __('Default Fill', 'gutenverse'),
                     value: 'fill'
                 },
                 {
-                    label: 'Sharp',
+                    label: __('Sharp', 'gutenverse'),
                     value: 'sharp'
                 },
                 {
-                    label: 'Sharp Fill',
+                    label: __('Sharp Fill', 'gutenverse'),
                     value: 'sharp-fill'
                 },
                 {
-                    label: 'Thumbs Up',
+                    label: __('Thumbs Up', 'gutenverse'),
                     value: 'thumbs'
                 },
                 {
-                    label: 'Smiley Fill',
+                    label: __('Smiley Fill', 'gutenverse'),
                     value: 'smile-2'
                 },
             ]

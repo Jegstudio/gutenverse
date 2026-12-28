@@ -78,7 +78,7 @@ export const replyPanel = (props) => {
         },
         {
             id: 'replyBorder',
-            label: __('Reply Border', '--gctd--'),
+            label: __('Reply Border', 'gutenverse'),
             component: BorderResponsiveControl,
             allowDeviceControl: true,
             liveStyle: {

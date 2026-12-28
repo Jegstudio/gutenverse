@@ -63,8 +63,8 @@ const TabHeadingItem = ({
         </Tooltip>}
         <RichText
             tagName={headingTag}
-            aria-label={__('Tab text')}
-            placeholder={__('Add text…')}
+            aria-label={__('Tab text', 'gutenverse')}
+            placeholder={__('Add text…', 'gutenverse')}
             value={tab.text}
             onChange={value => editTabHeading(value, index)}
             withoutInteractiveFormatting

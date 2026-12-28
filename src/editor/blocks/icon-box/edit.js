@@ -248,7 +248,7 @@ const IconBoxBlock = compose(
                         usingDynamic={true}
                         setPanelState={setPanelState}
                         panelState={iconBoxPanelState}
-                        title="Global Link"
+                        title={__("Global Link", 'gutenverse')}
                         panelIsClicked={panelIsClicked}
                         setPanelIsClicked={setPanelIsClicked}
                     />,

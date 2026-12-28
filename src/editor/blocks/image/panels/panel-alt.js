@@ -32,7 +32,7 @@ export const altPanel = (props) => {
             id: 'fetchPriorityHigh',
             label: __('Fetch Priority High', 'gutenverse'),
             component: CheckboxControl,
-            description: __('Signals the browser to prioritize fetching this image. Use this only for the LCP (Largest Contentful Paint) element.', '--gctd--')
+            description: __('Signals the browser to prioritize fetching this image. Use this only for the LCP (Largest Contentful Paint) element.', 'gutenverse')
         },
         {
             id: 'altType',
@@ -40,15 +40,15 @@ export const altPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: 'None',
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: 'Alt from Image',
+                    label: __('Alt from Image', 'gutenverse'),
                     value: 'original'
                 },
                 {
-                    label: 'Custom Alt',
+                    label: __('Custom Alt', 'gutenverse'),
                     value: 'custom'
                 },
             ]

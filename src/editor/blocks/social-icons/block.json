@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/social-icons",
+	"textdomain": "gutenverse",
 	"title": "Social Icons",
 	"description": "Show social networks link to your website visitors",
 	"class_callback": "\\Gutenverse\\Block\\Social_Icons",

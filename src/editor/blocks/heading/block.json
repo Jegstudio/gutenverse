@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/heading",
+	"textdomain": "gutenverse",
 	"title": "Heading",
 	"class_callback": "\\Gutenverse\\Block\\Heading",
 	"description": "Create Title/Heading on your page.",

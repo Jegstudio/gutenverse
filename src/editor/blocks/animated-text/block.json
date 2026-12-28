@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/animated-text",
+	"textdomain": "gutenverse",
 	"title": "Animated Text",
 	"description": "Create text with beautiful animation flow.",
 	"category": "gutenverse-element",

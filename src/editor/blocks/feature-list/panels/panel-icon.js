@@ -1,3 +1,4 @@
+import { escapeHTML } from '@wordpress/escape-html';
 import { __ } from '@wordpress/i18n';
 import { ColorControl, RepeaterControl, SizeControl, SwitchControl } from 'gutenverse-core/controls';
 import { featureListGetBlockStyle } from '../styles/block-style';
@@ -16,11 +17,11 @@ export const iconPanel = (props) => {
             options: [
                 {
                     value: 'all',
-                    label: 'All'
+                    label: __('All', 'gutenverse')
                 },
                 {
                     value: 'single',
-                    label: 'Single'
+                    label: __('Single', 'gutenverse')
                 }
             ],
             onChange: ({ __iconStyleSwitch }) => setSwitcher({ ...switcher, iconStyleSwitch: __iconStyleSwitch })
@@ -77,11 +78,11 @@ export const iconPanel = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __allIconStyleSwitch }) => setSwitcher({ ...switcher, allIconStyleSwitch: __allIconStyleSwitch })
@@ -149,7 +150,7 @@ export const iconPanel = (props) => {
         {
             id: 'featureList',
             component: RepeaterControl,
-            titleFormat: '<strong><%= value.title ? value.title : "Feature List" %></strong>',
+            titleFormat: value => '<strong>' + (value.title || escapeHTML(__('Feature List', 'gutenverse'))) + '</strong>',
             isAddNew: false,
             show: switcher.iconStyleSwitch === 'single',
             options: [
@@ -165,11 +166,11 @@ export const iconPanel = (props) => {
                     options: [
                         {
                             value: 'normal',
-                            label: 'Normal'
+                            label: __('Normal', 'gutenverse')
                         },
                         {
                             value: 'hover',
-                            label: 'Hover'
+                            label: __('Hover', 'gutenverse')
                         }
                     ],
                     onChange: ({ __singleIconStyleSwitch }) => setSwitcher({ ...switcher, singleIconStyleSwitch: __singleIconStyleSwitch })

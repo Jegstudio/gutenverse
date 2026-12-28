@@ -1,4 +1,5 @@
 
+import { __ } from '@wordpress/i18n';
 import { renderIcon, dummyText, parseUnicode } from 'gutenverse-core/helper';
 
 const PostListContent = (props) => {
@@ -104,7 +105,7 @@ const PostListContent = (props) => {
             {postData.length > 0 ? (
                 postData.map((post, index) => renderPost(post, index))
             ) : (
-                <div className="guten-empty-posts">No posts found</div>
+                <div className="guten-empty-posts">{__("No posts found", 'gutenverse')}</div>
             )}
         </div>
     );

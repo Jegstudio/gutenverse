@@ -1,3 +1,4 @@
+import { __ } from '@wordpress/i18n';
 import { compose } from '@wordpress/compose';
 import { useEffect, useRef, useState } from '@wordpress/element';
 import { useBlockProps } from '@wordpress/block-editor';
@@ -305,7 +306,7 @@ const GalleryBlock = compose(
             <div className="gallery-sizer-element" ref={sizerRef}></div>
             {enableLoadMore && (showedItems < images.length) && <div className="load-more-items">
                 <div className="guten-gallery-loadmore">
-                    <a aria-label="Load more" href="#" className="guten-gallery-load-more" onClick={(e) => {
+                    <a aria-label={__("Load more", 'gutenverse')} href="#" className="guten-gallery-load-more" onClick={(e) => {
                         e.preventDefault();
                         setShowedItems(parseInt(showedItems) + parseInt(itemsPerLoad));
                     }}>

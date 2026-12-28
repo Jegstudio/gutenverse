@@ -16,15 +16,15 @@ export const contentColor = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Fill'),
+                    label: __('Fill', 'gutenverse'),
                     value: 'fill'
                 },
                 {
-                    label: __('Border'),
+                    label: __('Border', 'gutenverse'),
                     value: 'border'
                 },
                 {
-                    label: __('Custom'),
+                    label: __('Custom', 'gutenverse'),
                     value: 'custom'
                 },
             ],
@@ -35,11 +35,11 @@ export const contentColor = (props) => {
             options: [
                 {
                     value: 'normal',
-                    label: 'Normal'
+                    label: __('Normal', 'gutenverse')
                 },
                 {
                     value: 'hover',
-                    label: 'Hover'
+                    label: __('Hover', 'gutenverse')
                 }
             ],
             onChange: ({ __socialIconsHover }) => setSwitcher({ ...switcher, socialIconsHover: __socialIconsHover })
@@ -171,11 +171,11 @@ export const contentColor = (props) => {
             options: [
                 {
                     value: 'color',
-                    label: 'Color'
+                    label: __('Color', 'gutenverse')
                 },
                 {
                     value: 'gradient',
-                    label: 'Gradient'
+                    label: __('Gradient', 'gutenverse')
                 }
             ],
             onChange: ({ __bgIconType }) => setSwitcher({ ...switcher, bgIconsType: __bgIconType })

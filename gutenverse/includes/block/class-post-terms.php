@@ -54,7 +54,7 @@ class Post_Terms extends Block_Abstract {
 					$content .= '</div>';
 					return $content;
 				}
-				return "<div class='post-term-block'><{$html_tag} class='term-item'>No Terms Found</{$html_tag}></div>";
+				return "<div class='post-term-block'><{$html_tag} class='term-item'>" . esc_html__( 'No Terms Found', 'gutenverse' ) . "</{$html_tag}></div>";
 			} else {
 				if ( ! empty( $term_list ) ) {
 					$count = count( $term_list );

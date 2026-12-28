@@ -56,7 +56,7 @@ const HeadingTypeToolbar = ({ type, onChange }) => {
                         aria-expanded={ isOpen }
                         aria-haspopup="true"
                         icon={ <HeadingLevelIcon level={ type } /> }
-                        label={ __( 'Change heading level' ) }
+                        label={ __( 'Change heading level', 'gutenverse' ) }
                         onClick={ onToggle }
                         onKeyDown={ openOnArrowDown }
                         showTooltip
@@ -66,7 +66,7 @@ const HeadingTypeToolbar = ({ type, onChange }) => {
             renderContent={ () => (
                 <Toolbar
                     className="block-library-heading-level-toolbar"
-                    label={ __( 'Change heading level' ) }
+                    label={ __( 'Change heading level', 'gutenverse' ) }
                 >
                     <ToolbarGroup
                         isCollapsed={ false }
@@ -80,7 +80,7 @@ const HeadingTypeToolbar = ({ type, onChange }) => {
                                     />
                                 ),
                                 title: sprintf(
-                                    __( 'Heading %d' ),
+                                    __( 'Heading %d', 'gutenverse' ),
                                     targetType
                                 ),
                                 isActive,

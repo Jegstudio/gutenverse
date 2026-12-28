@@ -90,11 +90,11 @@ export const settingPanel = ({ postType, inheritQuery }) => {
             show: showPostFilters,
             options: [
                 {
-                    label: __('Page'),
+                    label: __('Page', 'gutenverse'),
                     value: 'page'
                 },
                 {
-                    label: __('Post'),
+                    label: __('Post', 'gutenverse'),
                     value: 'post'
                 },
             ]

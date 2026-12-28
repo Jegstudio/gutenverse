@@ -17,27 +17,27 @@ export const panelBody = props => {
             component: SelectControl,
             options: [
                 {
-                    label: __('H1'),
+                    label: __('H1', 'gutenverse'),
                     value: 'h1'
                 },
                 {
-                    label: __('H2'),
+                    label: __('H2', 'gutenverse'),
                     value: 'h2'
                 },
                 {
-                    label: __('H3'),
+                    label: __('H3', 'gutenverse'),
                     value: 'h3'
                 },
                 {
-                    label: __('H4'),
+                    label: __('H4', 'gutenverse'),
                     value: 'h4'
                 },
                 {
-                    label: __('H5'),
+                    label: __('H5', 'gutenverse'),
                     value: 'h5'
                 },
                 {
-                    label: __('H6'),
+                    label: __('H6', 'gutenverse'),
                     value: 'h6'
                 },
             ],
@@ -54,11 +54,11 @@ export const panelBody = props => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Before'),
+                    label: __('Before', 'gutenverse'),
                     value: 'before'
                 },
                 {
-                    label: __('After'),
+                    label: __('After', 'gutenverse'),
                     value: 'after'
                 },
             ],
@@ -118,11 +118,11 @@ export const panelBody = props => {
             options: [
                 {
                     value: 'left',
-                    label: 'From Left'
+                    label: __('From Left', 'gutenverse')
                 },
                 {
                     value: 'right',
-                    label: 'From Right'
+                    label: __('From Right', 'gutenverse')
                 },
             ]
         },

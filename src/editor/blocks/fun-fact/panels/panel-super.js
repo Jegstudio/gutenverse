@@ -94,15 +94,15 @@ export const superPanel = ({ elementId }) => {
             options: [
                 {
                     value: 'super',
-                    label: 'Top'
+                    label: __('Top', 'gutenverse')
                 },
                 {
                     value: 'baseline',
-                    label: 'Middle'
+                    label: __('Middle', 'gutenverse')
                 },
                 {
                     value: 'sub',
-                    label: 'Bottom'
+                    label: __('Bottom', 'gutenverse')
                 },
             ],
         },

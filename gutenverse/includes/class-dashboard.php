@@ -41,6 +41,8 @@ class Dashboard {
 			true
 		);
 
+		wp_set_script_translations( 'gutenverse-blocks', 'gutenverse', GUTENVERSE_LANG_DIR );
+
 		$include = ( include GUTENVERSE_DIR . '/lib/dependencies/dashboard.asset.php' )['dependencies'];
 
 		wp_enqueue_script(
@@ -50,6 +52,8 @@ class Dashboard {
 			GUTENVERSE_VERSION,
 			true
 		);
+
+		wp_set_script_translations( 'gutenverse-dashboard', 'gutenverse', GUTENVERSE_LANG_DIR );
 
 		wp_enqueue_style(
 			'gutenverse-dashboard',

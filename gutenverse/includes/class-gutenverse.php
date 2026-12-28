@@ -416,7 +416,9 @@ class Gutenverse {
 	 * Initialize Framework.
 	 */
 	public function init_framework() {
-		if ( $this->can_load_framework() ) {
+		if ( $this->can_load_framework() && ! defined( 'GUTENVERSE_FRAMEWORK_VERSION' ) ) {
+			defined( 'GUTENVERSE_FRAMEWORK_TEXT_DOMAIN' ) || define( 'GUTENVERSE_FRAMEWORK_TEXT_DOMAIN', 'gutenverse' );
+			defined( 'GUTENVERSE_FRAMEWORK_LANG_DIR' ) || define( 'GUTENVERSE_FRAMEWORK_LANG_DIR', GUTENVERSE_LANG_DIR );
 			defined( 'GUTENVERSE_FRAMEWORK_URL_PATH' ) || define( 'GUTENVERSE_FRAMEWORK_URL_PATH', plugins_url( GUTENVERSE ) . '/lib/framework' );
 			require_once GUTENVERSE_DIR . 'lib/framework/bootstrap.php';
 		}
@@ -427,7 +429,7 @@ class Gutenverse {
 	 */
 	public function load_textdomain() {
 		add_action( 'rest_api_init', array( $this, 'init_api' ) );
-		load_plugin_textdomain( 'gutenverse', false, GUTENVERSE_LANG_DIR );
+		load_plugin_textdomain( 'gutenverse', false, 'gutenverse/languages' );
 	}
 
 	/**

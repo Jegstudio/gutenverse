@@ -19,23 +19,23 @@ export const paginationPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('No Pagination'),
+                    label: __('No Pagination', 'gutenverse'),
                     value: 'disable'
                 },
                 {
-                    label: __('Load More'),
+                    label: __('Load More', 'gutenverse'),
                     value: 'loadmore'
                 },
                 {
-                    label: __('Auto Load on Scroll'),
+                    label: __('Auto Load on Scroll', 'gutenverse'),
                     value: 'scrollload'
                 },
                 {
-                    label: __('Prev Next'),
+                    label: __('Prev Next', 'gutenverse'),
                     value: 'prevnext'
                 },
                 {
-                    label: __('Number'),
+                    label: __('Number', 'gutenverse'),
                     value: 'number'
                 },
             ],
@@ -120,11 +120,11 @@ export const paginationPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Before'),
+                    label: __('Before', 'gutenverse'),
                     value: 'before'
                 },
                 {
-                    label: __('After'),
+                    label: __('After', 'gutenverse'),
                     value: 'after'
                 }
             ]

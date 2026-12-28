@@ -1,3 +1,4 @@
+import { escapeHTML } from '@wordpress/escape-html';
 import { __ } from '@wordpress/i18n';
 import { AlertControl, ColorControl, DimensionControl, RepeaterControl, SwitchControl, TypographyControl } from 'gutenverse-core/controls';
 
@@ -10,18 +11,18 @@ export const lightboxStylePanel = ( { switcher, setSwitcher } ) => {
             options: [
                 {
                     value: 'all',
-                    label: 'All'
+                    label: __('All', 'gutenverse')
                 },
                 {
                     value: 'single',
-                    label: 'Single'
+                    label: __('Single', 'gutenverse')
                 }
             ],
             onChange: ({ __lightboxItemStyleSwitch }) => setSwitcher({ ...switcher, lightboxItemStyleSwitch: __lightboxItemStyleSwitch })
         },
         {
             id: 'itemLightboxTextMargin',
-            label: __('Desc Margin', '--gctd--'),
+            label: __('Desc Margin', 'gutenverse'),
             component: DimensionControl,
             show: (switcher.lightboxItemStyleSwitch === 'all' || !switcher.lightboxItemStyleSwitch),
             allowDeviceControl: true,
@@ -47,7 +48,7 @@ export const lightboxStylePanel = ( { switcher, setSwitcher } ) => {
         },
         {
             id: 'itemLightboxTextPadding',
-            label: __('Desc Padding', '--gctd--'),
+            label: __('Desc Padding', 'gutenverse'),
             component: DimensionControl,
             show: (switcher.lightboxItemStyleSwitch === 'all' || !switcher.lightboxItemStyleSwitch),
             allowDeviceControl: true,
@@ -98,7 +99,7 @@ export const lightboxStylePanel = ( { switcher, setSwitcher } ) => {
         {
             id: 'images',
             component: RepeaterControl,
-            titleFormat: '<strong><%= value.title ? value.title : "Gallery Item" %></strong>',
+            titleFormat: value => '<strong>' + (value.title || escapeHTML(__('Gallery Item', 'gutenverse'))) + '</strong>',
             isAddNew: false,
             show: switcher.lightboxItemStyleSwitch === 'single',
             options: [
@@ -106,7 +107,7 @@ export const lightboxStylePanel = ( { switcher, setSwitcher } ) => {
                     id: 'divider-notice',
                     component: AlertControl,
                     children: <>
-                        <span>{__('This Panel Option Only Show If You Enable "Lightbox Description"')}</span>
+                        <span>{__('This Panel Option Only Show If You Enable "Lightbox Description"', 'gutenverse')}</span>
                     </>,
                     show: (item) => {
                         return !item?.lightboxDescription;
@@ -114,7 +115,7 @@ export const lightboxStylePanel = ( { switcher, setSwitcher } ) => {
                 },
                 {
                     id: 'itemLightboxTextMargin',
-                    label: __('Desc Margin', '--gctd--'),
+                    label: __('Desc Margin', 'gutenverse'),
                     component: DimensionControl,
                     allowDeviceControl: true,
                     show: (item) => {
@@ -142,7 +143,7 @@ export const lightboxStylePanel = ( { switcher, setSwitcher } ) => {
                 },
                 {
                     id: 'itemLightboxTextPadding',
-                    label: __('Desc Padding', '--gctd--'),
+                    label: __('Desc Padding', 'gutenverse'),
                     component: DimensionControl,
                     show: (item) => {
                         return item?.lightboxDescription;

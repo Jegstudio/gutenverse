@@ -14,27 +14,27 @@ export const linePanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('None'),
+                    label: __('None', 'gutenverse'),
                     value: 'none'
                 },
                 {
-                    label: __('Top'),
+                    label: __('Top', 'gutenverse'),
                     value: 'top'
                 },
                 {
-                    label: __('Bottom'),
+                    label: __('Bottom', 'gutenverse'),
                     value: 'bottom'
                 },
                 {
-                    label: __('Left of Title'),
+                    label: __('Left of Title', 'gutenverse'),
                     value: 'before'
                 },
                 {
-                    label: __('Right of Title'),
+                    label: __('Right of Title', 'gutenverse'),
                     value: 'after'
                 },
                 {
-                    label: __('Between Title and Subtitle'),
+                    label: __('Between Title and Subtitle', 'gutenverse'),
                     value: 'between'
                 },
             ]
@@ -132,19 +132,19 @@ export const linePanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Default/Solid'),
+                    label: __('Default/Solid', 'gutenverse'),
                     value: 'solid'
                 },
                 {
-                    label: __('Dotted'),
+                    label: __('Dotted', 'gutenverse'),
                     value: 'dotted'
                 },
                 {
-                    label: __('Dashed'),
+                    label: __('Dashed', 'gutenverse'),
                     value: 'dashed'
                 },
                 {
-                    label: __('Double'),
+                    label: __('Double', 'gutenverse'),
                     value: 'double'
                 },
             ],

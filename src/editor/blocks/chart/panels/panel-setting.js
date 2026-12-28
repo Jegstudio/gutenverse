@@ -13,11 +13,11 @@ export const settingPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('Pie'),
+                    label: __('Pie', 'gutenverse'),
                     value: 'doughnut'
                 },
                 {
-                    label: __('Bar'),
+                    label: __('Bar', 'gutenverse'),
                     value: 'bar'
                 },
                 // {

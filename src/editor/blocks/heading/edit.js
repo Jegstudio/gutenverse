@@ -123,8 +123,8 @@ const HeadingBlock = compose(
             blockProps={blockProps}
             tagName={tagName}
             onChange={value => setAttributes({ content: value })}
-            placeholder={__('Write heading…')}
-            ariaLabel={__('Heading Paragraph')}
+            placeholder={__('Write heading…', 'gutenverse')}
+            ariaLabel={__('Heading Paragraph', 'gutenverse')}
             multiline={false}
             setAttributes={setAttributes}
             attributes={attributes}

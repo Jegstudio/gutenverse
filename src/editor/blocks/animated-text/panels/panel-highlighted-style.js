@@ -10,7 +10,7 @@ export const styleHighlightPanel = (props) => {
     return [
         {
             id: 'highlightColorType',
-            label: __('Color Type'),
+            label: __('Color Type', 'gutenverse'),
             component: SelectControl,
             options: [
                 {
@@ -68,12 +68,12 @@ export const styleHighlightPanel = (props) => {
         },
         {
             id: 'highlightRoundedEdges',
-            label: __('Rounded Edges'),
+            label: __('Rounded Edges', 'gutenverse'),
             component: CheckboxControl,
         },
         {
             id: 'highlightInFront',
-            label: __('Bring to Front'),
+            label: __('Bring to Front', 'gutenverse'),
             component: CheckboxControl,
         },
     ];

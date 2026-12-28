@@ -15,7 +15,7 @@ export const filterSearchPanel = (props) => {
             id: 'divider-notice',
             component: AlertControl,
             children: <>
-                <span>{__('This Panel Option Only Show If You Choose "Filter & Search" for Filter Type Option')}</span>
+                <span>{__('This Panel Option Only Show If You Choose "Filter & Search" for Filter Type Option', 'gutenverse')}</span>
             </>
         },
     ];
@@ -25,7 +25,7 @@ export const filterSearchPanel = (props) => {
             id: 'submenuSplitter0',
             first: true,
             component: HeadingControl,
-            label: __('Search Control')
+            label: __('Search Control', 'gutenverse')
         },
         {
             id: 'searchControlWidth',
@@ -126,7 +126,7 @@ export const filterSearchPanel = (props) => {
         {
             id: 'submenuSplitter1',
             component: HeadingControl,
-            label: __('Control Tab')
+            label: __('Control Tab', 'gutenverse')
         },
         {
             id: 'filterSearchTypography',
@@ -144,11 +144,11 @@ export const filterSearchPanel = (props) => {
             component: SelectControl,
             options: [
                 {
-                    label: __('After'),
+                    label: __('After', 'gutenverse'),
                     value: 'after'
                 },
                 {
-                    label: __('Before'),
+                    label: __('Before', 'gutenverse'),
                     value: 'before'
                 },
             ]
@@ -354,7 +354,7 @@ export const filterSearchPanel = (props) => {
         {
             id: 'submenuSplitter',
             component: HeadingControl,
-            label: __('Separator')
+            label: __('Separator', 'gutenverse')
         },
         {
             id: 'filterSearchSeparatorSize',
@@ -409,7 +409,7 @@ export const filterSearchPanel = (props) => {
         {
             id: 'submenuSplitter2',
             component: HeadingControl,
-            label: __('Form')
+            label: __('Form', 'gutenverse')
         },
         {
             id: 'filterSearchFormText',
@@ -504,7 +504,7 @@ export const filterSearchPanel = (props) => {
         {
             id: 'submenuSplitter3',
             component: HeadingControl,
-            label: __('Dropdown')
+            label: __('Dropdown', 'gutenverse')
         },
         {
             id: 'filterSearchDropdownTextColor',

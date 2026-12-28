@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/divider",
+	"textdomain": "gutenverse",
 	"class_callback": "\\Gutenverse\\Block\\Divider",
 	"title": "Divider",
 	"description": "Split your content with a customizable divider.",

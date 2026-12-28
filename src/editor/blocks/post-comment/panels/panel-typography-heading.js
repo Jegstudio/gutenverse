@@ -16,11 +16,11 @@ export const headingTypographyPanel = (props) => {
             options: [
                 {
                     value: 'formComment',
-                    label: 'Form Heading'
+                    label: __('Form Heading', 'gutenverse')
                 },
                 {
                     value: 'titleComment',
-                    label: 'Comment Title'
+                    label: __('Comment Title', 'gutenverse')
                 }
             ],
             onChange: ({ __commentType }) => setSwitcher({ ...switcher, commentType: __commentType })
@@ -79,7 +79,7 @@ export const headingTypographyPanel = (props) => {
             id: 'splitSubmenu3',
             component: HeadingControl,
             show: switcher.commentType === 'titleComment',
-            label: __('Title Text')
+            label: __('Title Text', 'gutenverse')
         },
         {
             id: 'typographyCommentTitle',
@@ -134,7 +134,7 @@ export const headingTypographyPanel = (props) => {
             id: 'splitSubmenu4',
             component: HeadingControl,
             show: switcher.commentType === 'titleComment',
-            label: __('Comments Count')
+            label: __('Comments Count', 'gutenverse')
         },
         {
             id: 'commentCountTypography',
@@ -163,7 +163,7 @@ export const headingTypographyPanel = (props) => {
             id: 'splitSubmenu5',
             component: HeadingControl,
             show: switcher.commentType === 'titleComment',
-            label: __('Post Title')
+            label: __('Post Title', 'gutenverse')
         },
         {
             id: 'postTitleTypography',

@@ -154,8 +154,8 @@ const InstallPlugin = ({ action, setAction, updateProgress }) => {
         switch (action) {
             case 'done':
                 return <Fragment>
-                    <div className="button-done">{__('Installed & Activated', 'gutenverse-companion')}</div>
-                    <div onClick={() => updateProgress('upgradePro', 1)} className="button-next">{__('Next', 'gutenverse-companion')}</div>
+                    <div className="button-done">{__('Installed & Activated', 'gutenverse')}</div>
+                    <div onClick={() => updateProgress('upgradePro', 1)} className="button-next">{__('Next', 'gutenverse')}</div>
                 </Fragment>;
             case 'loading':
                 return <Fragment>
@@ -164,14 +164,14 @@ const InstallPlugin = ({ action, setAction, updateProgress }) => {
             case 'install':
             default:
                 return <Fragment>
-                    <div onClick={() => onInstall()} className="button-install">{__('Install Required Plugins', 'gutenverse-companion')}</div>
+                    <div onClick={() => onInstall()} className="button-install">{__('Install Required Plugins', 'gutenverse')}</div>
                 </Fragment>;
         }
     };
 
     return <div className="plugin-install">
-        <h1 className="content-title">{__('Install Required Plugins', 'gutenverse-companion')}</h1>
-        <p className="content-desc">{__('To access the full range of theme features, please install and activate the required plugins. Your enhanced user experience is just a few steps away!', 'gutenverse-companion')}</p>
+        <h1 className="content-title">{__('Install Required Plugins', 'gutenverse')}</h1>
+        <p className="content-desc">{__('To access the full range of theme features, please install and activate the required plugins. Your enhanced user experience is just a few steps away!', 'gutenverse')}</p>
         <div className="plugin-list">
             {plugins?.map((plugin, key) => {
                 return <div className={`plugin-data ${plugin.active && 'active'}`} key={key}>
@@ -182,7 +182,7 @@ const InstallPlugin = ({ action, setAction, updateProgress }) => {
                         <h3 className="plugin-title">{boldWord(plugin?.title, 'Gutenverse')}</h3>
                         <p className="plugin-desc">{plugin?.short_desc.toLowerCase()}</p>
                     </div>
-                    {plugin.active && <div className="active-badge">Installed</div>}
+                    {plugin.active && <div className="active-badge">{__("Installed", 'gutenverse')}</div>}
                 </div>;
             })}
         </div>
@@ -316,7 +316,7 @@ const UpgradePro = ({ updateProgress }) => {
         <div className="slider-wrapper">
             <Splide
                 ref={splideRef}
-                aria-label="My Favorite Images"
+                aria-label={__("My Favorite Images", 'gutenverse')}
                 hasTrack={false}
                 options={{
                     width: '860px',
@@ -334,32 +334,32 @@ const UpgradePro = ({ updateProgress }) => {
                         <div className="upgrade-pro-content">
                             <div className="content-left">
                                 <h3 className="content-title">
-                                    {__('Get ', 'gutenverse-companion')}{pro_title}
+                                    {__('Get ', 'gutenverse')}{pro_title}
                                 </h3>
                                 <p className="content-desc">
-                                    {__('Unlock ' + pro_title + ' and gain access to 50+ other premium niche themes, full access to all advanced Pro features by upgrading to a Gutenverse Professional license or higher.', 'gutenverse-companion')}
+                                    {__('Unlock ' + pro_title + ' and gain access to 50+ other premium niche themes, full access to all advanced Pro features by upgrading to a Gutenverse Professional license or higher.', 'gutenverse')}
                                 </p>
                                 <ul className="content-list">
                                     <li>
                                         <div className="circle"><Check size={12} /></div>
-                                        <span>{__('Unlock ', 'gutenverse-companion')}<b>{__('1000+', 'gutenverse-companion')}</b>{__(' Template Library', 'gutenverse-companion')}</span>
+                                        <span>{__('Unlock ', 'gutenverse')}<b>{__('1000+', 'gutenverse')}</b>{__(' Template Library', 'gutenverse')}</span>
                                     </li>
                                     <li>
                                         <div className="circle"><Check size={12} /></div>
-                                        <span>{__('Unlock ', 'gutenverse-companion')}<b>{__('50+', 'gutenverse-companion')}</b>{__(' Premium Niche Themes', 'gutenverse-companion')}</span>
+                                        <span>{__('Unlock ', 'gutenverse')}<b>{__('50+', 'gutenverse')}</b>{__(' Premium Niche Themes', 'gutenverse')}</span>
                                     </li>
                                     <li>
                                         <div className="circle"><Check size={12} /></div>
-                                        <span>{__('Unlock ', 'gutenverse-companion')}<b>{__('100+', 'gutenverse-companion')}</b>{__(' Advanced Blocks', 'gutenverse-companion')}</span>
+                                        <span>{__('Unlock ', 'gutenverse')}<b>{__('100+', 'gutenverse')}</b>{__(' Advanced Blocks', 'gutenverse')}</span>
                                     </li>
                                     <li>
                                         <div className="circle"><Check size={12} /></div>
-                                        <span>{__('Unlock ', 'gutenverse-companion')}<b>{__('1000+', 'gutenverse-companion')}</b>{__(' Icons Selector', 'gutenverse-companion')}</span>
+                                        <span>{__('Unlock ', 'gutenverse')}<b>{__('1000+', 'gutenverse')}</b>{__(' Icons Selector', 'gutenverse')}</span>
                                     </li>
                                 </ul>
                                 <div className="upgrade-pro-button" onClick={() => window.open(upgradePro + '?utm_source=' + slug +'&utm_medium=wizard&utm_campaign=upgradepro', '_blank')}>
                                     <div className="button-content-wrapper">
-                                        <span>{__('Upgrade To PRO', 'gutenverse-companion')}</span>
+                                        <span>{__('Upgrade To PRO', 'gutenverse')}</span>
                                         <svg width={16} height={16} viewBox="0 0 15 15" fill={'white'} transform={'translate(0,0)'} xmlns="http://www.w3.org/2000/svg">
                                             <path d="M3.25 9.5L2 2.625L5.4375 5.75L7.625 2L9.8125 5.75L13.25 2.625L12 9.5H3.25ZM12 11.375C12 11.75 11.75 12 11.375 12H3.875C3.5 12 3.25 11.75 3.25 11.375V10.75H12V11.375Z" fill={'white'} />
                                         </svg>
@@ -382,52 +382,52 @@ const UpgradePro = ({ updateProgress }) => {
                         <div className="upgrade-pro-content">
                             <div className="content-left">
                                 <h3 className="content-title">
-                                    {__('Design Without Limits', 'gutenverse-companion')}
+                                    {__('Design Without Limits', 'gutenverse')}
                                 </h3>
                                 <p className="content-desc">
-                                    {__('Unlock unlimited creative possibilities and craft a truly stunning website experience.', 'gutenverse-companion')}
+                                    {__('Unlock unlimited creative possibilities and craft a truly stunning website experience.', 'gutenverse')}
                                 </p>
                                 <div className="column">
                                     <ul className="content-list">
                                         <li>
                                             <div className="circle"><Check size={12} /></div>
-                                            <span>{__('Advanced Animation Effects.', 'gutenverse-companion')}</span>
+                                            <span>{__('Advanced Animation Effects.', 'gutenverse')}</span>
                                         </li>
                                         <li>
                                             <div className="circle"><Check size={12} /></div>
-                                            <span>{__('Transform.', 'gutenverse-companion')}</span>
+                                            <span>{__('Transform.', 'gutenverse')}</span>
                                         </li>
                                         <li>
                                             <div className="circle"><Check size={12} /></div>
-                                            <span>{__('Text Clip.', 'gutenverse-companion')}</span>
+                                            <span>{__('Text Clip.', 'gutenverse')}</span>
                                         </li>
                                         <li>
                                             <div className="circle"><Check size={12} /></div>
-                                            <span>{__('Highlight Styles.', 'gutenverse-companion')}</span>
+                                            <span>{__('Highlight Styles.', 'gutenverse')}</span>
                                         </li>
                                     </ul>
                                     <ul className="content-list">
                                         <li>
                                             <div className="circle"><Check size={12} /></div>
-                                            <span>{__('Animated Shape Dividers.', 'gutenverse-companion')}</span>
+                                            <span>{__('Animated Shape Dividers.', 'gutenverse')}</span>
                                         </li>
                                         <li>
                                             <div className="circle"><Check size={12} /></div>
-                                            <span>{__('Mouse Move Effect.', 'gutenverse-companion')}</span>
+                                            <span>{__('Mouse Move Effect.', 'gutenverse')}</span>
                                         </li>
                                         <li>
                                             <div className="circle"><Check size={12} /></div>
-                                            <span>{__('Fluid Background.', 'gutenverse-companion')}</span>
+                                            <span>{__('Fluid Background.', 'gutenverse')}</span>
                                         </li>
                                         <li>
                                             <div className="circle"><Check size={12} /></div>
-                                            <span>{__('Background Effects.', 'gutenverse-companion')}</span>
+                                            <span>{__('Background Effects.', 'gutenverse')}</span>
                                         </li>
                                     </ul>
                                 </div>
                                 <div className="upgrade-pro-button" onClick={() => window.open(upgradePro + '?utm_source=' + slug + '&utm_medium=wizard&utm_campaign=upgradepro', '_blank')}>
                                     <div className="button-content-wrapper">
-                                        <span>{__('Upgrade To PRO', 'gutenverse-companion')}</span>
+                                        <span>{__('Upgrade To PRO', 'gutenverse')}</span>
                                         <svg width={16} height={16} viewBox="0 0 15 15" fill={'white'} transform={'translate(0,0)'} xmlns="http://www.w3.org/2000/svg">
                                             <path d="M3.25 9.5L2 2.625L5.4375 5.75L7.625 2L9.8125 5.75L13.25 2.625L12 9.5H3.25ZM12 11.375C12 11.75 11.75 12 11.375 12H3.875C3.5 12 3.25 11.75 3.25 11.375V10.75H12V11.375Z" fill={'white'} />
                                         </svg>
@@ -456,28 +456,28 @@ const UpgradePro = ({ updateProgress }) => {
                         <div className="upgrade-pro-content">
                             <div className="content-left">
                                 <h3 className="content-title">
-                                    {__('Engage Visitors, Drive Results', 'gutenverse-companion')}
+                                    {__('Engage Visitors, Drive Results', 'gutenverse')}
                                 </h3>
                                 <p className="content-desc">
-                                    {__('Turn your website into a lead-generation machine and keep your audience engaged.', 'gutenverse-companion')}
+                                    {__('Turn your website into a lead-generation machine and keep your audience engaged.', 'gutenverse')}
                                 </p>
                                 <ul className="content-list">
                                     <li>
                                         <div className="circle"><Check size={12} /></div>
-                                        <span>{__('Gutenverse Form.', 'gutenverse-companion')}</span>
+                                        <span>{__('Gutenverse Form.', 'gutenverse')}</span>
                                     </li>
                                     <li>
                                         <div className="circle"><Check size={12} /></div>
-                                        <span>{__('Gutenverse Popup.', 'gutenverse-companion')}</span>
+                                        <span>{__('Gutenverse Popup.', 'gutenverse')}</span>
                                     </li>
                                     <li>
                                         <div className="circle"><Check size={12} /></div>
-                                        <span>{__('Gutenverse News.', 'gutenverse-companion')}</span>
+                                        <span>{__('Gutenverse News.', 'gutenverse')}</span>
                                     </li>
                                 </ul>
                                 <div className="upgrade-pro-button" onClick={() => window.open(upgradePro + '?utm_source=' + slug + '&utm_medium=wizard&utm_campaign=upgradepro', '_blank')}>
                                     <div className="button-content-wrapper">
-                                        <span>{__('Upgrade To PRO', 'gutenverse-companion')}</span>
+                                        <span>{__('Upgrade To PRO', 'gutenverse')}</span>
                                         <svg width={16} height={16} viewBox="0 0 15 15" fill={'white'} transform={'translate(0,0)'} xmlns="http://www.w3.org/2000/svg">
                                             <path d="M3.25 9.5L2 2.625L5.4375 5.75L7.625 2L9.8125 5.75L13.25 2.625L12 9.5H3.25ZM12 11.375C12 11.75 11.75 12 11.375 12H3.875C3.5 12 3.25 11.75 3.25 11.375V10.75H12V11.375Z" fill={'white'} />
                                         </svg>
@@ -501,17 +501,17 @@ const UpgradePro = ({ updateProgress }) => {
                         <div className="upgrade-pro-content">
                             <div className="content-left">
                                 <h3 className="content-title">
-                                    {__('Why Upgrade to PRO?', 'gutenverse-companion')}
+                                    {__('Why Upgrade to PRO?', 'gutenverse')}
                                 </h3>
                                 <p className="content-desc">
-                                    {__('With', 'gutenverse-companion')}<b>{__(' Gutenverse PRO', 'gutenverse-companion')}</b>{__(' you\'re not just unlocking extra features—you\'re unlocking freedom. Freedom to design faster. Freedom to be more creative. Freedom to engage your audience at a whole new level.', 'gutenverse-companion')}
+                                    {__('With', 'gutenverse')}<b>{__(' Gutenverse PRO', 'gutenverse')}</b>{__(' you\'re not just unlocking extra features—you\'re unlocking freedom. Freedom to design faster. Freedom to be more creative. Freedom to engage your audience at a whole new level.', 'gutenverse')}
                                 </p>
                                 <p className="content-desc bold">
-                                    {__('Ready to take your website to the next stage?', 'gutenverse-companion')}
+                                    {__('Ready to take your website to the next stage?', 'gutenverse')}
                                 </p>
                                 <div className="upgrade-pro-button" onClick={() => window.open(upgradePro + '?utm_source=' + slug + '&utm_medium=wizard&utm_campaign=upgradepro', '_blank')}>
                                     <div className="button-content-wrapper">
-                                        <span>{__('Upgrade To PRO', 'gutenverse-companion')}</span>
+                                        <span>{__('Upgrade To PRO', 'gutenverse')}</span>
                                         <svg width={16} height={16} viewBox="0 0 15 15" fill={'white'} transform={'translate(0,0)'} xmlns="http://www.w3.org/2000/svg">
                                             <path d="M3.25 9.5L2 2.625L5.4375 5.75L7.625 2L9.8125 5.75L13.25 2.625L12 9.5H3.25ZM12 11.375C12 11.75 11.75 12 11.375 12H3.875C3.5 12 3.25 11.75 3.25 11.375V10.75H12V11.375Z" fill={'white'} />
                                         </svg>
@@ -554,7 +554,7 @@ const UpgradePro = ({ updateProgress }) => {
                     <div className="progress-bar">
                         <p className="progress-bar-title">
                             <IconWorkFasterSVG />
-                            {__('Get ', 'gutenverse-companion')}{pro_title}</p>
+                            {__('Get ', 'gutenverse')}{pro_title}</p>
                         <div className="individual-progress-bar">
                             <div className="progress-bar-fill"></div>
                         </div>
@@ -562,7 +562,7 @@ const UpgradePro = ({ updateProgress }) => {
                     <div className="progress-bar">
                         <p className="progress-bar-title">
                             <IconLimitlessDesignSVG />
-                            {__('Limitless Design', 'gutenverse-companion')}
+                            {__('Limitless Design', 'gutenverse')}
                         </p>
                         <div className="individual-progress-bar">
                             <div className="progress-bar-fill"></div>
@@ -571,7 +571,7 @@ const UpgradePro = ({ updateProgress }) => {
                     <div className="progress-bar">
                         <p className="progress-bar-title">
                             <IconEngageResultSVG />
-                            {__('Engage Result', 'gutenverse-companion')}
+                            {__('Engage Result', 'gutenverse')}
                         </p>
                         <div className="individual-progress-bar">
                             <div className="progress-bar-fill"></div>
@@ -580,7 +580,7 @@ const UpgradePro = ({ updateProgress }) => {
                     <div className="progress-bar">
                         <p className="progress-bar-title">
                             <IconStarSVG />
-                            {__('Upgrade PRO', 'gutenverse-companion')}
+                            {__('Upgrade PRO', 'gutenverse')}
                         </p>
                         <div className="individual-progress-bar">
                             <div className="progress-bar-fill"></div>
@@ -595,9 +595,9 @@ const UpgradePro = ({ updateProgress }) => {
                     <svg width="16" height="9" viewBox="0 0 16 9" fill="none" xmlns="http://www.w3.org/2000/svg">
                         <path d="M15 5.1C15.3314 5.1 15.6 4.83137 15.6 4.5C15.6 4.16863 15.3314 3.9 15 3.9V5.1ZM0.575736 4.07574C0.341421 4.31005 0.341421 4.68995 0.575736 4.92426L4.39411 8.74264C4.62843 8.97696 5.00833 8.97696 5.24264 8.74264C5.47696 8.50833 5.47696 8.12843 5.24264 7.89411L1.84853 4.5L5.24264 1.10589C5.47696 0.871573 5.47696 0.491674 5.24264 0.257359C5.00833 0.0230446 4.62843 0.0230446 4.39411 0.257359L0.575736 4.07574ZM15 3.9L1 3.9V5.1L15 5.1V3.9Z" fill="#99A2A9" />
                     </svg>
-                    {__('Back', 'gutenverse-companion')}
+                    {__('Back', 'gutenverse')}
                 </div>
-                <div onClick={() => updateProgress('done', 1)} className="button-next">{__('Next', 'gutenverse-companion')}</div>
+                <div onClick={() => updateProgress('done', 1)} className="button-next">{__('Next', 'gutenverse')}</div>
             </div>
         </div>
     </div>;

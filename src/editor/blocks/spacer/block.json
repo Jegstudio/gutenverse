@@ -1,6 +1,7 @@
 {
 	"apiVersion": 3,
 	"name": "gutenverse/spacer",
+	"textdomain": "gutenverse",
 	"title": "Spacer",
 	"class_callback": "\\Gutenverse\\Block\\Spacer",
 	"description": "Create a spacer to give a gap between content",
